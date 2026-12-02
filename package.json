@@ -1,0 +1,13 @@
+{
+  "name": "himmelsfunke",
+  "private": true,
+  "scripts": {
+    "build": "tailwindcss -i ./src/input.css -o ./assets/css/style.css --minify",
+    "dev": "tailwindcss -i ./src/input.css -o ./assets/css/style.css --watch"
+  },
+  "devDependencies": {
+    "@fontsource/cormorant-garamond": "^5.1.0",
+    "@fontsource/nunito-sans": "^5.1.0",
+    "tailwindcss": "3.4.17"
+  }
+}

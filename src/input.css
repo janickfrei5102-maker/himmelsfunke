@@ -1,0 +1,37 @@
+@font-face{font-family:'Cormorant Garamond';src:url('../fonts/cormorant-garamond-latin-500-normal.woff2') format('woff2');font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:'Cormorant Garamond';src:url('../fonts/cormorant-garamond-latin-500-italic.woff2') format('woff2');font-weight:500;font-style:italic;font-display:swap}
+@font-face{font-family:'Cormorant Garamond';src:url('../fonts/cormorant-garamond-latin-600-normal.woff2') format('woff2');font-weight:600;font-style:normal;font-display:swap}
+@font-face{font-family:'Nunito Sans';src:url('../fonts/nunito-sans-latin-400-normal.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Nunito Sans';src:url('../fonts/nunito-sans-latin-600-normal.woff2') format('woff2');font-weight:600;font-style:normal;font-display:swap}
+@font-face{font-family:'Nunito Sans';src:url('../fonts/nunito-sans-latin-700-normal.woff2') format('woff2');font-weight:700;font-style:normal;font-display:swap}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
+  body { @apply bg-perl font-sans text-[1.125rem] leading-relaxed text-nacht antialiased; }
+  h1, h2, h3 { @apply font-serif font-medium tracking-tight; }
+  ::selection { @apply bg-magenta-300 text-nacht; }
+}
+
+@layer components {
+  .aurora-bg { @apply bg-aurora bg-cover bg-center; }
+  .glas { @apply rounded-3xl border border-white/20 bg-white/10 backdrop-blur-md; }
+  .eyebrow { @apply text-sm font-semibold uppercase tracking-[0.2em] text-violett-600; }
+  .btn { @apply inline-flex items-center gap-2 rounded-full px-7 py-3.5 text-base font-semibold transition; }
+  .btn-hell { @apply btn bg-white text-nacht shadow-lg shadow-nacht/20 hover:bg-violett-50; }
+  .btn-rand { @apply btn border border-white/50 text-white hover:bg-white/10; }
+  .karte { @apply flex flex-col overflow-hidden rounded-3xl bg-white shadow-[0_10px_40px_-15px_rgba(28,22,64,0.25)] ring-1 ring-violett-100 transition hover:-translate-y-1 hover:shadow-[0_20px_50px_-15px_rgba(107,63,160,0.35)]; }
+  .preis { @apply mt-auto border-t border-violett-100 pt-4 text-base font-semibold text-violett-700; }
+}
+
+/* sanft leuchtender Schimmer über dem Aurora-Bild */
+.schimmer::after {
+  content: ""; position: absolute; inset: 0; pointer-events: none;
+  background: radial-gradient(60% 50% at 70% 20%, rgba(231,166,221,.25), transparent 70%);
+  animation: schimmer 12s ease-in-out infinite alternate;
+}
+@keyframes schimmer { from { opacity: .4; transform: translateX(-3%); } to { opacity: 1; transform: translateX(3%); } }
+@media (prefers-reduced-motion: reduce) { .schimmer::after { animation: none; } html { scroll-behavior: auto; } }
