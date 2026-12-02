@@ -125,5 +125,6 @@
 .foto { display: none; }
 [data-ansicht="bilder"] .buehne { display: none; }
 [data-ansicht="bilder"] .foto { display: block; }
-.wahl { color: #553183; }
-.wahl[aria-pressed="true"] { background: #6b3fa0; color: #fff; box-shadow: 0 2px 8px rgba(107,63,160,.35); }
+.wahl { min-height: 3rem; border-radius: 9999px; padding: 0 1.25rem; font-weight: 700; font-size: 1rem; color: #1c1640; transition: background .2s, color .2s; -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
+.wahl[aria-pressed="true"] { background: #1c1640; color: #fff; box-shadow: 0 2px 8px rgba(28,22,64,.4); }
+@media (max-width: 400px) { .wahl { padding: 0 .9rem; font-size: .95rem; } }

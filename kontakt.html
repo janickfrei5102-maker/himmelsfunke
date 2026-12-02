@@ -115,7 +115,7 @@
     const kopf = document.getElementById('kopf');
     const knopf = document.getElementById('menu-knopf');
     const menu = document.getElementById('menu');
-    const scrollen = () => kopf.classList.toggle('bg-nacht/90', window.scrollY > 40);
+    const scrollen = () => { const unten = window.scrollY > 40; kopf.classList.toggle('bg-nacht', unten); kopf.classList.toggle('shadow-lg', unten); };
     window.addEventListener('scroll', scrollen, { passive: true });
     scrollen();
     knopf.addEventListener('click', () => {
