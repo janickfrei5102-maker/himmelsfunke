@@ -38,14 +38,41 @@
       <div class="mx-auto max-w-6xl px-5 md:px-8">
         <p class="mb-4 text-sm font-semibold uppercase tracking-[0.3em] text-violett-100">Heilsitzungen</p>
         <h1 class="max-w-3xl text-5xl leading-[1.05] text-white md:text-6xl">Heilsitzungen für Mensch und Tier</h1>
-        <p class="mt-6 max-w-2xl text-xl text-violett-50/90">Jede Methode in einer kleinen Animation erklärt. Viele Behandlungen sind auch als Fernbehandlung möglich.</p>
+        <p class="mt-6 max-w-2xl text-xl text-violett-50/90">Viele Behandlungen sind auch als Fernbehandlung möglich. Rufen Sie mich an, gemeinsam finden wir heraus, was für Sie stimmig ist.</p>
       </div>
     </section>
-        <nav class="mx-auto max-w-6xl px-5 pt-10 md:px-8" aria-label="Methoden"><div class="flex flex-wrap gap-3"><a href="#energetisch" class="rounded-full bg-white px-4 py-2 text-base text-violett-700 shadow-sm ring-1 ring-violett-100 transition hover:bg-violett-600 hover:text-white">Energetische Heilsitzung</a><a href="#marhythe" class="rounded-full bg-white px-4 py-2 text-base text-violett-700 shadow-sm ring-1 ring-violett-100 transition hover:bg-violett-600 hover:text-white">Matrix-Rhythmus-Therapie</a><a href="#homoeopathie" class="rounded-full bg-white px-4 py-2 text-base text-violett-700 shadow-sm ring-1 ring-violett-100 transition hover:bg-violett-600 hover:text-white">Homöopathie</a><a href="#radionik" class="rounded-full bg-white px-4 py-2 text-base text-violett-700 shadow-sm ring-1 ring-violett-100 transition hover:bg-violett-600 hover:text-white">Radionik</a><a href="#tierkommunikation" class="rounded-full bg-white px-4 py-2 text-base text-violett-700 shadow-sm ring-1 ring-violett-100 transition hover:bg-violett-600 hover:text-white">Tierkommunikation</a><a href="#medial" class="rounded-full bg-white px-4 py-2 text-base text-violett-700 shadow-sm ring-1 ring-violett-100 transition hover:bg-violett-600 hover:text-white">Mediale Botschaften</a><a href="#trauer" class="rounded-full bg-white px-4 py-2 text-base text-violett-700 shadow-sm ring-1 ring-violett-100 transition hover:bg-violett-600 hover:text-white">Trauer- und Sterbebegleitung</a><a href="#hausreinigung" class="rounded-full bg-white px-4 py-2 text-base text-violett-700 shadow-sm ring-1 ring-violett-100 transition hover:bg-violett-600 hover:text-white">Haus- und Geschäftsreinigung</a></div></nav>
+        <div class="sticky top-[4.75rem] z-30 border-b border-violett-100 bg-perl/95 backdrop-blur">
+      <div class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-x-6 gap-y-2 px-5 py-3 md:px-8">
+        <p class="text-base text-nacht/70">Zum Testen: Welche Darstellung gefällt Ihnen besser?</p>
+        <div class="inline-flex rounded-full bg-violett-100 p-1" role="group" aria-label="Darstellung der Therapien wählen">
+          <button type="button" data-wahl="animation" aria-pressed="true" class="wahl rounded-full px-5 py-2 text-base font-semibold transition">Animationen</button>
+          <button type="button" data-wahl="bilder" aria-pressed="false" class="wahl rounded-full px-5 py-2 text-base font-semibold transition">Bilder</button>
+        </div>
+      </div>
+    </div>
+    <script>
+      (function () {
+        var wahl = 'animation', root = document.documentElement;
+        try { wahl = localStorage.getItem('ansicht') || wahl; } catch (e) {}
+        var q = new URLSearchParams(location.search).get('ansicht');
+        if (q === 'bilder' || q === 'animation') wahl = q;
+        function setze(w, speichern) {
+          root.setAttribute('data-ansicht', w);
+          document.querySelectorAll('.wahl').forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.wahl === w); });
+          if (!speichern) return;
+          try { localStorage.setItem('ansicht', w); } catch (e) {}
+          var u = new URL(location.href); u.searchParams.set('ansicht', w); history.replaceState(null, '', u);
+        }
+        setze(wahl, false);
+        document.querySelectorAll('.wahl').forEach(function (b) { b.addEventListener('click', function () { setze(b.dataset.wahl, true); }); });
+      })();
+    </script>
+    <nav class="mx-auto max-w-6xl px-5 pt-10 md:px-8" aria-label="Methoden"><div class="flex flex-wrap gap-3"><a href="#energetisch" class="rounded-full bg-white px-4 py-2 text-base text-violett-700 shadow-sm ring-1 ring-violett-100 transition hover:bg-violett-600 hover:text-white">Energetische Heilsitzung</a><a href="#marhythe" class="rounded-full bg-white px-4 py-2 text-base text-violett-700 shadow-sm ring-1 ring-violett-100 transition hover:bg-violett-600 hover:text-white">Matrix-Rhythmus-Therapie</a><a href="#homoeopathie" class="rounded-full bg-white px-4 py-2 text-base text-violett-700 shadow-sm ring-1 ring-violett-100 transition hover:bg-violett-600 hover:text-white">Homöopathie</a><a href="#radionik" class="rounded-full bg-white px-4 py-2 text-base text-violett-700 shadow-sm ring-1 ring-violett-100 transition hover:bg-violett-600 hover:text-white">Radionik</a><a href="#tierkommunikation" class="rounded-full bg-white px-4 py-2 text-base text-violett-700 shadow-sm ring-1 ring-violett-100 transition hover:bg-violett-600 hover:text-white">Tierkommunikation</a><a href="#medial" class="rounded-full bg-white px-4 py-2 text-base text-violett-700 shadow-sm ring-1 ring-violett-100 transition hover:bg-violett-600 hover:text-white">Mediale Botschaften</a><a href="#trauer" class="rounded-full bg-white px-4 py-2 text-base text-violett-700 shadow-sm ring-1 ring-violett-100 transition hover:bg-violett-600 hover:text-white">Trauer- und Sterbebegleitung</a><a href="#hausreinigung" class="rounded-full bg-white px-4 py-2 text-base text-violett-700 shadow-sm ring-1 ring-violett-100 transition hover:bg-violett-600 hover:text-white">Haus- und Geschäftsreinigung</a></div></nav>
 
-    <section id="energetisch" class="bg-perl scroll-mt-16 py-20 md:py-28">
+    <section id="energetisch" class="bg-perl scroll-mt-32 py-20 md:py-28">
       <div class="mx-auto grid max-w-6xl items-center gap-10 px-5 md:grid-cols-2 md:gap-16 md:px-8">
-        <div class="erscheint buehne mx-auto w-full max-w-lg shadow-2xl shadow-violett-600/30">
+        <div class="erscheint mx-auto w-full max-w-lg">
+          <div class="buehne shadow-2xl shadow-violett-600/30">
 <svg viewBox="0 0 400 400" class="relative h-full w-full" role="img" aria-label="Sitzende Figur, deren sieben Chakren nacheinander farbig aufleuchten">
 <defs>
 <linearGradient id="e-strahl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".6"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
@@ -65,6 +92,8 @@
 <circle class="chakra-glow" style="--i:6" cx="200" cy="295" r="17" fill="#f87171" filter="url(#e-blur)"/><circle class="chakra" style="--i:6;--c:#f87171" cx="200" cy="295" r="8"/>
 
 </svg>
+          </div>
+          <img class="foto aspect-square w-full rounded-[2rem] object-cover object-center shadow-2xl shadow-violett-600/30" src="assets/img/energetisch.jpg" alt="Lichtstrahlen brechen sich in einem Kristall" loading="lazy">
         </div>
         <div class="erscheint">
           <p class="eyebrow">Ihr Energiefeld kommt wieder ins Fliessen</p>
@@ -80,9 +109,10 @@
       </div>
     </section>
 
-    <section id="marhythe" class="bg-violett-50 scroll-mt-16 py-20 md:py-28">
+    <section id="marhythe" class="bg-violett-50 scroll-mt-32 py-20 md:py-28">
       <div class="mx-auto grid max-w-6xl items-center gap-10 px-5 md:grid-cols-2 md:gap-16 md:px-8">
-        <div class="erscheint buehne mx-auto w-full max-w-lg shadow-2xl shadow-violett-600/30 md:order-2">
+        <div class="erscheint mx-auto w-full max-w-lg md:order-2">
+          <div class="buehne shadow-2xl shadow-violett-600/30">
 <svg viewBox="0 0 400 400" class="relative h-full w-full" role="img" aria-label="Ein Resonator sendet eine Welle, verkrampfte graue Zellen beginnen farbig im Takt zu schwingen">
 <defs><clipPath id="m-clip"><rect x="84" y="0" width="316" height="400"/></clipPath></defs>
 <g clip-path="url(#m-clip)"><path class="welle-lauf" d="M80 200 q10 -20 20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0" fill="none" stroke="#e7a6dd" stroke-width="3" stroke-opacity=".75"/></g>
@@ -121,6 +151,8 @@
 <g class="zelle" style="--c:5"><circle class="zelle-huelle" cx="355" cy="290" r="16"/><circle cx="355" cy="290" r="5" fill="#fff" fill-opacity=".55"/></g>
 
 </svg>
+          </div>
+          <img class="foto aspect-square w-full rounded-[2rem] object-cover object-top shadow-2xl shadow-violett-600/30" src="assets/img/marhythe.jpg" alt="Brigitta Brunner behandelt mit dem Gerät der Matrix-Rhythmus-Therapie" loading="lazy">
         </div>
         <div class="erscheint">
           <p class="eyebrow">Gesunde Zellen schwingen im Takt</p>
@@ -136,9 +168,10 @@
       </div>
     </section>
 
-    <section id="homoeopathie" class="bg-perl scroll-mt-16 py-20 md:py-28">
+    <section id="homoeopathie" class="bg-perl scroll-mt-32 py-20 md:py-28">
       <div class="mx-auto grid max-w-6xl items-center gap-10 px-5 md:grid-cols-2 md:gap-16 md:px-8">
-        <div class="erscheint buehne mx-auto w-full max-w-lg shadow-2xl shadow-violett-600/30">
+        <div class="erscheint mx-auto w-full max-w-lg">
+          <div class="buehne shadow-2xl shadow-violett-600/30">
 <svg viewBox="0 0 400 400" class="relative h-full w-full" role="img" aria-label="Ein Pendel schwingt über einem Foto, aus einem Fläschchen fallen Globuli">
 <circle cx="130" cy="60" r="5" fill="#fff" fill-opacity=".8"/>
 <g class="pendel"><line x1="130" y1="60" x2="130" y2="212" stroke="#fff" stroke-opacity=".6" stroke-width="2"/><polygon points="130,212 143,230 130,262 117,230" fill="#c3a6e0" stroke="#fff" stroke-opacity=".7" stroke-width="1.5"/></g>
@@ -155,6 +188,8 @@
 <path d="M232 330 Q275 368 318 330" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="2.5"/>
 <circle cx="262" cy="338" r="6" fill="#fff" fill-opacity=".85"/><circle cx="275" cy="342" r="6" fill="#fff" fill-opacity=".85"/><circle cx="288" cy="338" r="6" fill="#fff" fill-opacity=".85"/><circle cx="269" cy="330" r="6" fill="#fff" fill-opacity=".85"/><circle cx="282" cy="330" r="6" fill="#fff" fill-opacity=".85"/>
 </svg>
+          </div>
+          <img class="foto aspect-square w-full rounded-[2rem] object-cover object-center shadow-2xl shadow-violett-600/30" src="assets/img/homoeopathie.jpg" alt="Globuli und Heilpflanzenblüten" loading="lazy">
         </div>
         <div class="erscheint">
           <p class="eyebrow">Ähnliches heilt Ähnliches</p>
@@ -170,9 +205,10 @@
       </div>
     </section>
 
-    <section id="radionik" class="bg-violett-50 scroll-mt-16 py-20 md:py-28">
+    <section id="radionik" class="bg-violett-50 scroll-mt-32 py-20 md:py-28">
       <div class="mx-auto grid max-w-6xl items-center gap-10 px-5 md:grid-cols-2 md:gap-16 md:px-8">
-        <div class="erscheint buehne mx-auto w-full max-w-lg shadow-2xl shadow-violett-600/30 md:order-2">
+        <div class="erscheint mx-auto w-full max-w-lg md:order-2">
+          <div class="buehne shadow-2xl shadow-violett-600/30">
 <svg viewBox="0 0 400 400" class="relative h-full w-full" role="img" aria-label="Ein Radionikgerät sendet über die Antenne Wellen zu einem Foto, Tag für Tag">
 <circle class="ring" style="--i:0" cx="160" cy="112" r="16" fill="none" stroke="#e7a6dd" stroke-width="2"/>
 <circle class="ring" style="--i:1" cx="160" cy="112" r="16" fill="none" stroke="#e7a6dd" stroke-width="2"/>
@@ -198,6 +234,8 @@
 <circle class="tag" style="--i:6" cx="320" cy="362" r="9"/>
 
 </svg>
+          </div>
+          <img class="foto aspect-square w-full rounded-[2rem] object-cover object-center shadow-2xl shadow-violett-600/30" src="assets/img/radionik.jpg" alt="Lichtspiel in Regenbogenfarben" loading="lazy">
         </div>
         <div class="erscheint">
           <p class="eyebrow">Heilschwingungen über mehrere Tage</p>
@@ -213,9 +251,10 @@
       </div>
     </section>
 
-    <section id="tierkommunikation" class="bg-perl scroll-mt-16 py-20 md:py-28">
+    <section id="tierkommunikation" class="bg-perl scroll-mt-32 py-20 md:py-28">
       <div class="mx-auto grid max-w-6xl items-center gap-10 px-5 md:grid-cols-2 md:gap-16 md:px-8">
-        <div class="erscheint buehne mx-auto w-full max-w-lg shadow-2xl shadow-violett-600/30">
+        <div class="erscheint mx-auto w-full max-w-lg">
+          <div class="buehne shadow-2xl shadow-violett-600/30">
 <svg viewBox="0 0 400 400" class="relative h-full w-full" role="img" aria-label="Eine Katze und ein Mensch, zwischen ihnen fliessen Lichtfunken hin und her, darüber ein pulsierendes Herz">
 <path d="M138 185 C170 100 250 100 278 160" fill="none" stroke="#fff" stroke-opacity=".25" stroke-width="2" stroke-dasharray="4 8"/>
 <path class="herz" d="M208 84 C208 84 186 70 186 57 C186 49 193 44 199 44 C203 44 206 46 208 49 C210 46 213 44 217 44 C223 44 230 49 230 57 C230 70 208 84 208 84 Z" fill="#c24fb6"/>
@@ -235,6 +274,8 @@
 <circle r="4" fill="#fff"><animateMotion dur="3s" begin="2.5s" repeatCount="indefinite" path="M138 185 C170 100 250 100 278 160" keyPoints="1;0" keyTimes="0;1" calcMode="linear"/><animate attributeName="opacity" values="0;1;1;0" dur="3s" begin="2.5s" repeatCount="indefinite"/></circle>
 
 </svg>
+          </div>
+          <img class="foto aspect-square w-full rounded-[2rem] object-cover object-center shadow-2xl shadow-violett-600/30" src="assets/img/tiere.jpg" alt="Brigitta Brunner mit Hund und Katze auf dem Sofa" loading="lazy">
         </div>
         <div class="erscheint">
           <p class="eyebrow">Ein Gespräch von Seele zu Seele</p>
@@ -250,9 +291,10 @@
       </div>
     </section>
 
-    <section id="medial" class="bg-violett-50 scroll-mt-16 py-20 md:py-28">
+    <section id="medial" class="bg-violett-50 scroll-mt-32 py-20 md:py-28">
       <div class="mx-auto grid max-w-6xl items-center gap-10 px-5 md:grid-cols-2 md:gap-16 md:px-8">
-        <div class="erscheint buehne mx-auto w-full max-w-lg shadow-2xl shadow-violett-600/30 md:order-2">
+        <div class="erscheint mx-auto w-full max-w-lg md:order-2">
+          <div class="buehne shadow-2xl shadow-violett-600/30">
 <svg viewBox="0 0 400 400" class="relative h-full w-full" role="img" aria-label="Aus einem leuchtenden Himmel sinken Lichtkugeln zu einem Menschen">
 <defs>
 <radialGradient id="m6-portal"><stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset=".4" stop-color="#e7a6dd" stop-opacity=".5"/><stop offset="1" stop-color="#e7a6dd" stop-opacity="0"/></radialGradient>
@@ -268,6 +310,8 @@
 <g><circle r="11" fill="#e7a6dd" filter="url(#m6-blur)"/><circle r="5" fill="#fff"/><animateMotion dur="3.6s" begin="2.4s" repeatCount="indefinite" path="M272 92 C285 168 210 190 200 248"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.15;.8;1" dur="3.6s" begin="2.4s" repeatCount="indefinite"/></g>
 
 </svg>
+          </div>
+          <img class="foto aspect-square w-full rounded-[2rem] object-cover object-center shadow-2xl shadow-violett-600/30" src="assets/img/medial.jpg" alt="Lichtstrahl am blauen Himmel" loading="lazy">
         </div>
         <div class="erscheint">
           <p class="eyebrow">Ich übersetze, was die Lichtwelt mitteilt</p>
@@ -283,9 +327,10 @@
       </div>
     </section>
 
-    <section id="trauer" class="bg-perl scroll-mt-16 py-20 md:py-28">
+    <section id="trauer" class="bg-perl scroll-mt-32 py-20 md:py-28">
       <div class="mx-auto grid max-w-6xl items-center gap-10 px-5 md:grid-cols-2 md:gap-16 md:px-8">
-        <div class="erscheint buehne mx-auto w-full max-w-lg shadow-2xl shadow-violett-600/30">
+        <div class="erscheint mx-auto w-full max-w-lg">
+          <div class="buehne shadow-2xl shadow-violett-600/30">
 <svg viewBox="0 0 400 400" class="relative h-full w-full" role="img" aria-label="Eine brennende Kerze, aus der Flamme steigen kleine Lichter auf">
 <defs>
 <radialGradient id="t-glut"><stop offset="0" stop-color="#ffd89a" stop-opacity=".65"/><stop offset="1" stop-color="#ffd89a" stop-opacity="0"/></radialGradient>
@@ -299,6 +344,8 @@
 <line x1="200" y1="200" x2="200" y2="186" stroke="#3b2a4a" stroke-width="3" stroke-linecap="round"/>
 <g class="flamme"><path d="M200 112 C215 140 224 156 224 170 C224 185 213 194 200 194 C187 194 176 185 176 170 C176 156 185 140 200 112 Z" fill="url(#t-flamme)"/><path d="M200 150 C207 163 211 170 211 177 C211 184 206 189 200 189 C194 189 189 184 189 177 C189 170 193 163 200 150 Z" fill="#fff" fill-opacity=".85"/></g>
 </svg>
+          </div>
+          <img class="foto aspect-square w-full rounded-[2rem] object-cover object-center shadow-2xl shadow-violett-600/30" src="assets/img/trauer.jpg" alt="Sonnenuntergang über einem Hügel" loading="lazy">
         </div>
         <div class="erscheint">
           <p class="eyebrow">Jemand hört zu, ohne zu urteilen</p>
@@ -314,9 +361,10 @@
       </div>
     </section>
 
-    <section id="hausreinigung" class="bg-violett-50 scroll-mt-16 py-20 md:py-28">
+    <section id="hausreinigung" class="bg-violett-50 scroll-mt-32 py-20 md:py-28">
       <div class="mx-auto grid max-w-6xl items-center gap-10 px-5 md:grid-cols-2 md:gap-16 md:px-8">
-        <div class="erscheint buehne mx-auto w-full max-w-lg shadow-2xl shadow-violett-600/30 md:order-2">
+        <div class="erscheint mx-auto w-full max-w-lg md:order-2">
+          <div class="buehne shadow-2xl shadow-violett-600/30">
 <svg viewBox="0 0 400 400" class="relative h-full w-full" role="img" aria-label="Ein Haus voller dunkler Schatten, eine Räucherung zieht hindurch, danach leuchtet es und die Energie fliesst">
 <defs>
 <filter id="h-blur" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="9"/></filter>
@@ -337,6 +385,8 @@
   <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;.42;.5;.96;1" dur="9s" repeatCount="indefinite"/>
 </g>
 </svg>
+          </div>
+          <img class="foto aspect-square w-full rounded-[2rem] object-cover object-center shadow-2xl shadow-violett-600/30" src="assets/img/hausreinigung.jpg" alt="Klangschale, Federn und Räucherwerkzeuge" loading="lazy">
         </div>
         <div class="erscheint">
           <p class="eyebrow">Räume speichern Energie</p>

@@ -120,3 +120,10 @@
   .buehne svg *, .buehne svg { animation: none !important; }
   .js .erscheint { opacity: 1; transform: none; transition: none; }
 }
+
+/* Umschalter Animationen / Bilder (Heilsitzungen) */
+.foto { display: none; }
+[data-ansicht="bilder"] .buehne { display: none; }
+[data-ansicht="bilder"] .foto { display: block; }
+.wahl { color: #553183; }
+.wahl[aria-pressed="true"] { background: #6b3fa0; color: #fff; box-shadow: 0 2px 8px rgba(107,63,160,.35); }
