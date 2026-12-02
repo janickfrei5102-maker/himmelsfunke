@@ -1,0 +1,53 @@
+name: Auf Webhosting hochladen (FTPS)
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      testlauf:
+        description: "Testlauf: zeigt nur an, was hochgeladen würde, ohne den Server zu ändern"
+        type: boolean
+        default: true
+
+concurrency:
+  group: deploy
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  deploy:
+    # Läuft bei jedem Push erst, wenn die Repository-Variable DEPLOY_AKTIV auf "true" steht.
+    # Manuell lässt sich der Job jederzeit starten.
+    if: github.event_name == 'workflow_dispatch' || vars.DEPLOY_AKTIV == 'true'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+      - run: npm run build
+
+      - name: Dateien für den Server zusammenstellen
+        run: |
+          mkdir _site
+          cp *.html favicon.ico .htaccess _site/
+          cp -r assets _site/assets
+          find _site -type f | sort
+
+      - name: Per FTPS hochladen
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+        with:
+          server: ${{ secrets.FTP_SERVER }}
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          protocol: ${{ vars.FTP_PROTOCOL || 'ftps' }}
+          server-dir: ${{ vars.FTP_DIR || '/httpdocs/' }}
+          local-dir: ./_site/
+          dry-run: ${{ github.event_name == 'workflow_dispatch' && inputs.testlauf }}
