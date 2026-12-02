@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Himmelsfunke · Heilpraxis Brigitta Brunner, Unterkulm</title>
-  <meta name="description" content="Heilpraxis Himmelsfunke in Unterkulm: Energetische Heilsitzungen, Matrix-Rhythmus-Therapie, Homöopathie, Radionik, Tierkommunikation, mediale Botschaften und Trauerbegleitung für Mensch und Tier.">
+  <meta name="description" content="Heilpraxis Himmelsfunke in Unterkulm: Heilsitzungen für Körper, Geist und Seele, für Mensch und Tier.">
   <meta name="theme-color" content="#1c1640">
-  <meta property="og:title" content="Himmelsfunke · Heilpraxis für Körper, Geist und Seele">
-  <meta property="og:description" content="Heilpraxis von Brigitta Brunner in Unterkulm, für Mensch und Tier.">
-  <meta property="og:image" content="assets/img/aurora.jpg">
+  <meta property="og:title" content="Himmelsfunke · Heilpraxis Brigitta Brunner, Unterkulm">
+  <meta property="og:description" content="Heilpraxis Himmelsfunke in Unterkulm: Heilsitzungen für Körper, Geist und Seele, für Mensch und Tier.">
+  <meta property="og:image" content="assets/img/praxis-aussen.jpg">
   <link rel="icon" href="assets/img/icon.jpg">
   <link rel="preload" href="assets/fonts/cormorant-garamond-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/css/style.css">
@@ -16,46 +16,42 @@
 <body>
   <a href="#inhalt" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-full focus:bg-white focus:px-5 focus:py-3">Zum Inhalt springen</a>
 
-  <!-- Navigation -->
   <header id="kopf" class="fixed inset-x-0 top-0 z-40 transition-colors duration-300">
     <nav class="mx-auto flex max-w-6xl items-center justify-between px-5 py-4 md:px-8" aria-label="Hauptnavigation">
-      <a href="#" class="font-serif text-2xl font-semibold text-white">Himmelsfunke</a>
+      <a href="index.html" class="font-serif text-2xl font-semibold text-white">Himmelsfunke</a>
       <button id="menu-knopf" class="rounded-full p-2 text-white md:hidden" aria-expanded="false" aria-controls="menu" aria-label="Menü öffnen">
         <svg class="h-7 w-7" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg>
       </button>
       <ul id="menu" class="absolute inset-x-4 top-full hidden flex-col gap-1 rounded-2xl bg-nacht/95 p-4 text-lg text-white shadow-xl backdrop-blur md:static md:flex md:flex-row md:items-center md:gap-8 md:bg-transparent md:p-0 md:text-base md:shadow-none md:backdrop-blur-0">
-        <li><a class="block rounded-xl px-3 py-2 hover:text-magenta-300 md:p-0" href="#angebot">Angebot</a></li>
-        <li><a class="block rounded-xl px-3 py-2 hover:text-magenta-300 md:p-0" href="#ueber-mich">Über mich</a></li>
-        <li><a class="block rounded-xl px-3 py-2 hover:text-magenta-300 md:p-0" href="#praxis">Praxis</a></li>
-        <li><a class="mt-2 block rounded-full bg-white px-5 py-2.5 text-center font-semibold text-nacht hover:bg-violett-50 md:mt-0" href="#kontakt">Kontakt</a></li>
+        <li><a class="block rounded-xl px-3 py-2 md:p-0 text-magenta-300" href="index.html" aria-current="page">Home</a></li>
+        <li><a class="block rounded-xl px-3 py-2 md:p-0 hover:text-magenta-300" href="heilsitzungen.html">Heilsitzungen</a></li>
+        <li><a class="block rounded-xl px-3 py-2 md:p-0 hover:text-magenta-300" href="ueber-mich.html">Über mich</a></li>
+        <li><a class="mt-2 block rounded-full bg-white hover:bg-violett-50 px-5 py-2.5 text-center font-semibold text-nacht md:mt-0" href="kontakt.html">Kontakt</a></li>
       </ul>
     </nav>
   </header>
 
-  <!-- Hero -->
-  <section class="aurora-bg schimmer relative isolate flex min-h-[92vh] items-center overflow-hidden">
-    <div class="absolute inset-0 -z-10 bg-gradient-to-b from-nacht/50 via-nacht/20 to-nacht/70"></div>
-    <div class="mx-auto w-full max-w-6xl px-5 pb-20 pt-32 md:px-8">
-      <p class="mb-5 text-sm font-semibold uppercase tracking-[0.3em] text-violett-100">Heilpraxis in Unterkulm</p>
-      <h1 class="max-w-3xl text-5xl leading-[1.05] text-white sm:text-6xl md:text-7xl">
-        Körper, Geist und Seele <em class="text-magenta-300">wieder im Einklang</em>
-      </h1>
-      <p class="mt-6 max-w-xl text-xl text-violett-50/90">
-        Ich begleite Sie und Ihre Tiere mit Energiearbeit, Gesprächen und bewährten Heilmethoden. Einfühlsam, intuitiv und mit über 35 Jahren Erfahrung.
-      </p>
-      <div class="mt-10 flex flex-wrap gap-4">
-        <a href="tel:+41627760887" class="btn-hell">
-          <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5.5C3 4.1 4.1 3 5.5 3h1.6c.6 0 1.1.4 1.2 1l.8 3.6c.1.5-.1 1-.5 1.3l-1.6 1.1a12 12 0 0 0 6 6l1.1-1.6c.3-.4.8-.6 1.3-.5l3.6.8c.6.1 1 .6 1 1.2v1.6c0 1.4-1.1 2.5-2.5 2.5h-1C9.8 21 3 14.2 3 6.5v-1Z"/></svg>
-          Termin vereinbaren
-        </a>
-        <a href="#angebot" class="btn-rand">Mein Angebot</a>
-      </div>
-    </div>
-  </section>
-
   <main id="inhalt">
+    <section class="aurora-bg schimmer relative isolate flex min-h-[92vh] items-center overflow-hidden">
+      <div class="absolute inset-0 -z-10 bg-gradient-to-b from-nacht/50 via-nacht/20 to-nacht/70"></div>
+      <div class="mx-auto w-full max-w-6xl px-5 pb-20 pt-32 md:px-8">
+        <p class="mb-5 text-sm font-semibold uppercase tracking-[0.3em] text-violett-100">Heilpraxis in Unterkulm</p>
+        <h1 class="max-w-3xl text-5xl leading-[1.05] text-white sm:text-6xl md:text-7xl">
+          Körper, Geist und Seele <em class="text-magenta-300">wieder im Einklang</em>
+        </h1>
+        <p class="mt-6 max-w-xl text-xl text-violett-50/90">
+          Ich begleite Sie und Ihre Tiere mit Energiearbeit, Gesprächen und bewährten Heilmethoden. Einfühlsam, intuitiv und mit über 35 Jahren Erfahrung.
+        </p>
+        <div class="mt-10 flex flex-wrap gap-4">
+          <a href="tel:+41627760887" class="btn-hell">
+            <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5.5C3 4.1 4.1 3 5.5 3h1.6c.6 0 1.1.4 1.2 1l.8 3.6c.1.5-.1 1-.5 1.3l-1.6 1.1a12 12 0 0 0 6 6l1.1-1.6c.3-.4.8-.6 1.3-.5l3.6.8c.6.1 1 .6 1 1.2v1.6c0 1.4-1.1 2.5-2.5 2.5h-1C9.8 21 3 14.2 3 6.5v-1Z"/></svg>
+            Termin vereinbaren
+          </a>
+          <a href="heilsitzungen.html" class="btn-rand">Heilsitzungen</a>
+        </div>
+      </div>
+    </section>
 
-    <!-- Willkommen -->
     <section class="mx-auto grid max-w-6xl gap-12 px-5 py-24 md:grid-cols-5 md:px-8 md:py-32">
       <div class="md:col-span-2">
         <p class="eyebrow">Willkommen</p>
@@ -81,205 +77,111 @@
       </div>
     </section>
 
-    <!-- Angebot -->
-    <section id="angebot" class="bg-gradient-to-b from-violett-50 to-perl py-24 md:py-32">
+    <section class="bg-gradient-to-b from-violett-50 to-perl py-24 md:py-32">
       <div class="mx-auto max-w-6xl px-5 md:px-8">
-        <div class="max-w-2xl">
-          <p class="eyebrow">Angebot</p>
-          <h2 class="mt-3 text-4xl md:text-5xl">Heilsitzungen für Mensch und Tier</h2>
-          <p class="mt-5 text-lg">Viele Behandlungen sind auch als Fernbehandlung möglich. Rufen Sie mich an, gemeinsam finden wir heraus, was für Sie stimmig ist.</p>
+        <div class="flex flex-wrap items-end justify-between gap-6">
+          <div class="max-w-2xl">
+            <p class="eyebrow">Heilsitzungen</p>
+            <h2 class="mt-3 text-4xl md:text-5xl">Wie ich Sie begleiten kann</h2>
+          </div>
+          <a href="heilsitzungen.html" class="font-semibold text-violett-700 underline decoration-violett-300 underline-offset-4 hover:text-magenta-500">Alle Heilsitzungen und Preise</a>
         </div>
-
-        <div class="mt-14 grid gap-7 sm:grid-cols-2 lg:grid-cols-3">
-          <article class="karte">
-            <img src="assets/img/energetisch.jpg" alt="Lichtstrahl in einem Kristall" class="h-52 w-full object-cover" loading="lazy">
-            <div class="flex flex-1 flex-col p-7">
-              <h3 class="text-2xl">Energetische Heilsitzung</h3>
-              <p class="mt-3 mb-5 text-base">Blockaden lösen, Chakren und Meridiane harmonisieren, alte seelische Verletzungen heilen. Sie gehen entspannt und gestärkt nach Hause.</p>
-              <p class="preis">1 bis 1½ Std. · Fr.&nbsp;130 bis 150</p>
-            </div>
-          </article>
-
-          <article class="karte">
-            <img src="assets/img/marhythe.jpg" alt="Brigitta Brunner mit dem Gerät der Matrix-Rhythmus-Therapie" class="h-52 w-full object-cover object-top" loading="lazy">
-            <div class="flex flex-1 flex-col p-7">
-              <h3 class="text-2xl">Matrix-Rhythmus-Therapie</h3>
-              <p class="mt-3 mb-5 text-base">Bei Schmerzen, Verspannungen und eingeschränkter Beweglichkeit, etwa bei Arthrose, Rheuma, Narben oder Migräne. Entwickelt an der Universität Erlangen.</p>
-              <p class="preis">ca. 1 Std. · Fr.&nbsp;110</p>
-            </div>
-          </article>
-
-          <article class="karte">
-            <img src="assets/img/homoeopathie.jpg" alt="Globuli und Heilpflanzenblüten" class="h-52 w-full object-cover" loading="lazy">
-            <div class="flex flex-1 flex-col p-7">
-              <h3 class="text-2xl">Homöopathie</h3>
-              <p class="mt-3 mb-5 text-base">Ich teste anhand eines Fotos und einiger Haare aus, wo Ihr Körper Unterstützung braucht. Ein Praxisbesuch ist nicht nötig.</p>
-              <p class="preis">Auswertung Fr.&nbsp;90 · Nachkontrolle Fr.&nbsp;40</p>
-            </div>
-          </article>
-
-          <article class="karte">
-            <img src="assets/img/radionik.jpg" alt="Lichtspiel in Regenbogenfarben" class="h-52 w-full object-cover" loading="lazy">
-            <div class="flex flex-1 flex-col p-7">
-              <h3 class="text-2xl">Radionik</h3>
-              <p class="mt-3 mb-5 text-base">Heilschwingungen regen über mehrere Tage Ihre Selbstheilung an und lösen körperliche wie seelische Blockaden. Dafür genügt ein Foto.</p>
-              <p class="preis">Analyse Fr.&nbsp;70 · Übertragung Fr.&nbsp;3 pro Tag</p>
-            </div>
-          </article>
-
-          <article class="karte">
-            <img src="assets/img/tiere.jpg" alt="Brigitta Brunner mit Hund und Katze auf dem Sofa" class="h-52 w-full object-cover" loading="lazy">
-            <div class="flex flex-1 flex-col p-7">
-              <h3 class="text-2xl">Tierkommunikation</h3>
-              <p class="mt-3 mb-5 text-base">Ich übersetze, was Ihr Tier Ihnen sagen möchte, und helfe bei der Suche nach vermissten Tieren. Persönlich oder am Telefon.</p>
-              <p class="preis">Fr.&nbsp;130 pro Std.</p>
-            </div>
-          </article>
-
-          <article class="karte">
-            <img src="assets/img/medial.jpg" alt="Lichtstrahl am blauen Himmel" class="h-52 w-full object-cover" loading="lazy">
-            <div class="flex flex-1 flex-col p-7">
-              <h3 class="text-2xl">Mediale Botschaften</h3>
-              <p class="mt-3 mb-5 text-base">Ich stelle Kontakt zur geistigen Welt her, auch zu geliebten Verstorbenen, und überbringe ihre Botschaften. Die Zukunft sage ich nicht voraus.</p>
-              <p class="preis">Fr.&nbsp;130 pro Std.</p>
-            </div>
-          </article>
-
-          <article class="karte">
-            <img src="assets/img/trauer.jpg" alt="Sonnenuntergang über einem Hügel" class="h-52 w-full object-cover" loading="lazy">
-            <div class="flex flex-1 flex-col p-7">
-              <h3 class="text-2xl">Trauer- und Sterbebegleitung</h3>
-              <p class="mt-3 mb-5 text-base">Für Sterbende, Angehörige und Menschen in Lebenskrisen nach Verlust oder Trennung. Ich höre zu, ohne zu urteilen.</p>
-              <p class="preis">Fr.&nbsp;130 pro Std.</p>
-            </div>
-          </article>
-
-          <article class="karte">
-            <img src="assets/img/hausreinigung.jpg" alt="Klangschale, Federn und Räucherwerkzeuge" class="h-52 w-full object-cover" loading="lazy">
-            <div class="flex flex-1 flex-col p-7">
-              <h3 class="text-2xl">Haus- und Geschäftsreinigung</h3>
-              <p class="mt-3 mb-5 text-base">Fühlen Sie sich zu Hause müde, unwohl oder blockiert? Ich reinige Räume energetisch, vor Ort mit Räucherung oder radionisch.</p>
-              <p class="preis">Vor Ort nach Absprache · radionisch Fr.&nbsp;70 + Fr.&nbsp;3 pro Tag</p>
-            </div>
-          </article>
-
-          <article class="karte aurora-bg relative justify-end text-white">
-            <div class="absolute inset-0 bg-nacht/40"></div>
-            <div class="relative p-7">
-              <h3 class="text-3xl">Nicht sicher, was passt?</h3>
-              <p class="mt-3 text-base text-violett-50">Erzählen Sie mir am Telefon, was Sie bewegt. Ich berate Sie gerne.</p>
-              <a href="tel:+41627760887" class="btn-hell mt-6">062 776 08 87</a>
-            </div>
-          </article>
+        <div class="mt-12 grid gap-4 md:grid-cols-2">
+          <a href="heilsitzungen.html#energetisch" class="group flex items-center gap-4 rounded-2xl bg-white p-3 pr-5 shadow-sm ring-1 ring-violett-100 transition hover:-translate-y-0.5 hover:shadow-md hover:ring-violett-300">
+            <img src="assets/img/energetisch.jpg" alt="" class="h-20 w-20 shrink-0 rounded-xl object-cover" loading="lazy">
+            <span class="min-w-0 font-serif text-2xl leading-tight">Energetische Heilsitzung</span>
+            <svg class="ml-auto h-5 w-5 shrink-0 text-violett-500 transition group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="m9 6 6 6-6 6"/></svg>
+          </a>
+          <a href="heilsitzungen.html#marhythe" class="group flex items-center gap-4 rounded-2xl bg-white p-3 pr-5 shadow-sm ring-1 ring-violett-100 transition hover:-translate-y-0.5 hover:shadow-md hover:ring-violett-300">
+            <img src="assets/img/marhythe.jpg" alt="" class="h-20 w-20 shrink-0 rounded-xl object-cover" loading="lazy">
+            <span class="min-w-0 font-serif text-2xl leading-tight">Matrix-Rhythmus-Therapie</span>
+            <svg class="ml-auto h-5 w-5 shrink-0 text-violett-500 transition group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="m9 6 6 6-6 6"/></svg>
+          </a>
+          <a href="heilsitzungen.html#homoeopathie" class="group flex items-center gap-4 rounded-2xl bg-white p-3 pr-5 shadow-sm ring-1 ring-violett-100 transition hover:-translate-y-0.5 hover:shadow-md hover:ring-violett-300">
+            <img src="assets/img/homoeopathie.jpg" alt="" class="h-20 w-20 shrink-0 rounded-xl object-cover" loading="lazy">
+            <span class="min-w-0 font-serif text-2xl leading-tight">Homöopathie</span>
+            <svg class="ml-auto h-5 w-5 shrink-0 text-violett-500 transition group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="m9 6 6 6-6 6"/></svg>
+          </a>
+          <a href="heilsitzungen.html#radionik" class="group flex items-center gap-4 rounded-2xl bg-white p-3 pr-5 shadow-sm ring-1 ring-violett-100 transition hover:-translate-y-0.5 hover:shadow-md hover:ring-violett-300">
+            <img src="assets/img/radionik.jpg" alt="" class="h-20 w-20 shrink-0 rounded-xl object-cover" loading="lazy">
+            <span class="min-w-0 font-serif text-2xl leading-tight">Radionik</span>
+            <svg class="ml-auto h-5 w-5 shrink-0 text-violett-500 transition group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="m9 6 6 6-6 6"/></svg>
+          </a>
+          <a href="heilsitzungen.html#tierkommunikation" class="group flex items-center gap-4 rounded-2xl bg-white p-3 pr-5 shadow-sm ring-1 ring-violett-100 transition hover:-translate-y-0.5 hover:shadow-md hover:ring-violett-300">
+            <img src="assets/img/tiere.jpg" alt="" class="h-20 w-20 shrink-0 rounded-xl object-cover" loading="lazy">
+            <span class="min-w-0 font-serif text-2xl leading-tight">Tierkommunikation</span>
+            <svg class="ml-auto h-5 w-5 shrink-0 text-violett-500 transition group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="m9 6 6 6-6 6"/></svg>
+          </a>
+          <a href="heilsitzungen.html#medial" class="group flex items-center gap-4 rounded-2xl bg-white p-3 pr-5 shadow-sm ring-1 ring-violett-100 transition hover:-translate-y-0.5 hover:shadow-md hover:ring-violett-300">
+            <img src="assets/img/medial.jpg" alt="" class="h-20 w-20 shrink-0 rounded-xl object-cover" loading="lazy">
+            <span class="min-w-0 font-serif text-2xl leading-tight">Mediale Botschaften</span>
+            <svg class="ml-auto h-5 w-5 shrink-0 text-violett-500 transition group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="m9 6 6 6-6 6"/></svg>
+          </a>
+          <a href="heilsitzungen.html#trauer" class="group flex items-center gap-4 rounded-2xl bg-white p-3 pr-5 shadow-sm ring-1 ring-violett-100 transition hover:-translate-y-0.5 hover:shadow-md hover:ring-violett-300">
+            <img src="assets/img/trauer.jpg" alt="" class="h-20 w-20 shrink-0 rounded-xl object-cover" loading="lazy">
+            <span class="min-w-0 font-serif text-2xl leading-tight">Trauer- und Sterbebegleitung</span>
+            <svg class="ml-auto h-5 w-5 shrink-0 text-violett-500 transition group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="m9 6 6 6-6 6"/></svg>
+          </a>
+          <a href="heilsitzungen.html#hausreinigung" class="group flex items-center gap-4 rounded-2xl bg-white p-3 pr-5 shadow-sm ring-1 ring-violett-100 transition hover:-translate-y-0.5 hover:shadow-md hover:ring-violett-300">
+            <img src="assets/img/hausreinigung.jpg" alt="" class="h-20 w-20 shrink-0 rounded-xl object-cover" loading="lazy">
+            <span class="min-w-0 font-serif text-2xl leading-tight">Haus- und Geschäftsreinigung</span>
+            <svg class="ml-auto h-5 w-5 shrink-0 text-violett-500 transition group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="m9 6 6 6-6 6"/></svg>
+          </a>
         </div>
-
-        <aside class="mt-14 flex gap-4 rounded-2xl border border-violett-200 bg-white p-6 text-base md:p-8">
-          <svg class="mt-0.5 h-6 w-6 shrink-0 text-violett-600" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path stroke-linecap="round" d="M12 8h.01M11 12h1v4h1"/></svg>
-          <p><strong>Ergänzung zur Schulmedizin:</strong> Eine Heilsitzung ersetzt keinen Arztbesuch, keine Operation und keine Medikamente. Sie kann Ihre Genesung aber wirkungsvoll unterstützen, zum Beispiel nach einer Operation oder Chemotherapie.</p>
-        </aside>
       </div>
     </section>
 
-    <!-- Über mich -->
-    <section id="ueber-mich" class="mx-auto max-w-6xl px-5 py-24 md:px-8 md:py-32">
-      <div class="grid items-center gap-12 md:grid-cols-2 md:gap-16">
-        <div class="relative">
-          <div class="aurora-bg absolute -inset-4 -z-10 rounded-[2.5rem] opacity-70 blur-2xl"></div>
-          <img src="assets/img/praxis-2.jpg" alt="Brigitta Brunner breitet vor ihrer Praxis die Arme aus" class="aspect-[4/5] w-full rounded-[2rem] object-cover object-[45%_center] shadow-2xl" loading="lazy">
-        </div>
+    <section class="mx-auto grid max-w-6xl items-center gap-12 px-5 py-24 md:grid-cols-2 md:px-8 md:py-32">
+      <div class="relative">
+        <div class="aurora-bg absolute -inset-4 -z-10 rounded-[2.5rem] opacity-70 blur-2xl"></div>
+        <img src="assets/img/praxis-2.jpg" alt="Brigitta Brunner breitet vor ihrer Praxis die Arme aus" class="aspect-[4/3] w-full rounded-[2rem] object-cover object-[45%_30%] shadow-2xl" loading="lazy">
+      </div>
+      <div>
+        <p class="eyebrow">Über mich</p>
+        <h2 class="mt-3 text-4xl md:text-5xl">Brigitta Brunner</h2>
+        <p class="mt-6 text-lg">Schon als Kind spürte ich Energien, Gefühle und die Stimmungen von Tieren. Seit 1987 habe ich diese Gabe mit vielen Ausbildungen vertieft, von Homöopathie über Radionik bis zur Tierkommunikation.</p>
+        <a href="ueber-mich.html" class="btn mt-8 bg-violett-600 text-white hover:bg-violett-700">Mehr über mich</a>
+      </div>
+    </section>
+
+    <section class="aurora-bg schimmer relative isolate overflow-hidden py-20 text-white md:py-24">
+      <div class="absolute inset-0 -z-10 bg-nacht/45"></div>
+      <div class="mx-auto flex max-w-6xl flex-col items-start gap-8 px-5 md:flex-row md:items-center md:justify-between md:px-8">
         <div>
-          <p class="eyebrow">Über mich</p>
-          <h2 class="mt-3 text-4xl md:text-5xl">Brigitta Brunner</h2>
-          <div class="mt-6 space-y-5 text-lg">
-            <p>Schon als Kind spürte ich Energien, Gefühle und die Stimmungen von Tieren. Damals nannte man mich eine Träumerin. Heute ist diese Gabe meine Berufung.</p>
-            <p>Ich lebe mit meinen vierbeinigen Begleitern in Unterkulm, bin gerne mit meinem Hund in der Natur unterwegs und lese ein gutes Buch.</p>
-          </div>
-          <details class="group mt-8 rounded-2xl bg-violett-50 p-6 open:pb-7">
-            <summary class="flex cursor-pointer list-none items-center justify-between font-semibold text-violett-700">
-              Meine Ausbildungen seit 1987
-              <svg class="h-5 w-5 transition group-open:rotate-180" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="m6 9 6 6 6-6"/></svg>
-            </summary>
-            <ul class="mt-5 grid gap-x-6 gap-y-2 text-base sm:grid-cols-2">
-              <li>Matrix-Rhythmus-Therapie</li>
-              <li>Heilen mit Engeln (Barbara Hofstetter)</li>
-              <li>Radionik-Analysen</li>
-              <li>Homöopathie (Pit Fuchs)</li>
-              <li>Tierkommunikation (Helene Gerber)</li>
-              <li>Healingseminare (Victor Barron)</li>
-              <li>Energetische Haus- und Geschäftsreinigung</li>
-              <li>Ägyptische Heilerausbildungen</li>
-              <li>Matrix-Quantenheilung</li>
-              <li>Reiki</li>
-              <li>Energetisches Pendeln</li>
-              <li>Aromatherapie und Naturkosmetik</li>
-              <li>Sterbe- und Trauerbegleitung</li>
-            </ul>
-          </details>
+          <h2 class="text-4xl md:text-5xl">Ich freue mich auf Ihren Anruf</h2>
+          <p class="mt-3 text-lg text-violett-50/90">Telefonisch erreichen Sie mich von 17 bis 19 Uhr.</p>
         </div>
-      </div>
-    </section>
-
-    <!-- Praxis -->
-    <section id="praxis" class="bg-violett-50 py-24 md:py-32">
-      <div class="mx-auto max-w-6xl px-5 md:px-8">
-        <p class="eyebrow">Praxis</p>
-        <h2 class="mt-3 max-w-2xl text-4xl md:text-5xl">Ein Ort zum Ankommen</h2>
-        <p class="mt-5 max-w-2xl text-lg">Jede Behandlung hat ihren eigenen Raum. So können Sie ungestört zur Ruhe kommen.</p>
-        <div class="mt-12 grid gap-6 md:grid-cols-3 md:grid-rows-2">
-          <figure class="relative overflow-hidden rounded-3xl md:col-span-2 md:row-span-2">
-            <img src="assets/img/praxis-aussen.jpg" alt="Sitzplatz mit Blumen vor dem Eingang der Heilpraxis Himmelsfunke" class="aspect-[3/2] h-full w-full object-cover md:aspect-auto" loading="lazy">
-            <figcaption class="absolute bottom-4 left-4 rounded-full bg-white/90 px-4 py-1.5 text-base backdrop-blur">Eingang und Sitzplatz</figcaption>
-          </figure>
-          <figure class="relative overflow-hidden rounded-3xl">
-            <img src="assets/img/raum-gespraech.jpg" alt="Gesprächsraum mit türkisem Sofa" class="aspect-[4/3] h-full w-full object-cover" loading="lazy">
-            <figcaption class="absolute bottom-4 left-4 rounded-full bg-white/90 px-4 py-1.5 text-base backdrop-blur">Gesprächs- und Wohlfühloase</figcaption>
-          </figure>
-          <figure class="relative overflow-hidden rounded-3xl">
-            <img src="assets/img/raum-marhythe.jpg" alt="Behandlungsraum für die Matrix-Rhythmus-Therapie" class="aspect-[4/3] h-full w-full object-cover object-[center_30%]" loading="lazy">
-            <figcaption class="absolute bottom-4 left-4 rounded-full bg-white/90 px-4 py-1.5 text-base backdrop-blur">Matrix-Rhythmus-Therapie</figcaption>
-          </figure>
-        </div>
-      </div>
-    </section>
-
-    <!-- Kontakt -->
-    <section id="kontakt" class="aurora-bg schimmer relative isolate overflow-hidden py-24 text-white md:py-32">
-      <div class="absolute inset-0 -z-10 bg-nacht/55"></div>
-      <div class="mx-auto grid max-w-6xl gap-12 px-5 md:grid-cols-2 md:px-8">
-        <div>
-          <p class="text-sm font-semibold uppercase tracking-[0.2em] text-magenta-300">Kontakt</p>
-          <h2 class="mt-3 text-4xl md:text-5xl">Ich freue mich auf Sie</h2>
-          <p class="mt-5 max-w-md text-lg text-violett-50/90">Am einfachsten erreichen Sie mich telefonisch. Gemeinsam besprechen wir Ihr Anliegen und vereinbaren einen Termin.</p>
-        </div>
-        <div class="glas space-y-6 p-7 text-lg md:p-9">
-          <div>
-            <p class="text-sm uppercase tracking-widest text-violett-100">Telefon</p>
-            <a href="tel:+41627760887" class="font-serif text-3xl hover:text-magenta-300">062 776 08 87</a>
-            <p class="text-base text-violett-50/80">17 bis 19 Uhr</p>
-          </div>
-          <div>
-            <p class="text-sm uppercase tracking-widest text-violett-100">Natel für Notfälle</p>
-            <a href="tel:+41796565796" class="font-serif text-2xl hover:text-magenta-300">079 656 57 96</a>
-          </div>
-          <div>
-            <p class="text-sm uppercase tracking-widest text-violett-100">E-Mail</p>
-            <a href="mailto:brigitta.brunner@himmelsfunke.ch" class="break-all hover:text-magenta-300">brigitta.brunner@himmelsfunke.ch</a>
-          </div>
-          <div>
-            <p class="text-sm uppercase tracking-widest text-violett-100">Adresse</p>
-            <address class="not-italic">Heilpraxis Himmelsfunke<br>Brigitta Brunner<br>Mittelstrasse 7, 5726 Unterkulm</address>
-            <a href="https://www.google.com/maps/search/?api=1&query=Mittelstrasse+7%2C+5726+Unterkulm" target="_blank" rel="noopener" class="mt-2 inline-block text-base underline decoration-magenta-300 underline-offset-4 hover:text-magenta-300">Route planen</a>
-          </div>
+        <div class="flex flex-wrap gap-4">
+          <a href="tel:+41627760887" class="btn-hell">062 776 08 87</a>
+          <a href="kontakt.html" class="btn-rand">Kontakt und Anfahrt</a>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="bg-nacht-900 py-10 text-base text-violett-100/80">
-    <div class="mx-auto flex max-w-6xl flex-col gap-4 px-5 md:flex-row md:items-center md:justify-between md:px-8">
-      <p><span class="font-serif text-xl text-white">Himmelsfunke</span> · Heilpraxis für Körper, Geist und Seele</p>
-      <p>© <span id="jahr">2026</span> Brigitta Brunner, Unterkulm</p>
+  <footer class="bg-nacht-900 py-14 text-base text-violett-100/80">
+    <div class="mx-auto grid max-w-6xl gap-10 px-5 md:grid-cols-3 md:px-8">
+      <div>
+        <p class="font-serif text-2xl text-white">Himmelsfunke</p>
+        <p class="mt-2">Heilpraxis für Körper, Geist und Seele, für Mensch und Tier.</p>
+      </div>
+      <div>
+        <p class="text-sm uppercase tracking-widest text-violett-300">Kontakt</p>
+        <p class="mt-2">Brigitta Brunner<br>Mittelstrasse 7, 5726 Unterkulm<br>
+          <a class="hover:text-white" href="tel:+41627760887">062 776 08 87</a> (17 bis 19 Uhr)<br>
+          <a class="hover:text-white" href="mailto:brigitta.brunner@himmelsfunke.ch">brigitta.brunner@himmelsfunke.ch</a></p>
+      </div>
+      <div>
+        <p class="text-sm uppercase tracking-widest text-violett-300">Seiten</p>
+        <ul class="mt-2 space-y-1">
+          <li><a class="hover:text-white" href="index.html">Home</a></li>
+          <li><a class="hover:text-white" href="heilsitzungen.html">Heilsitzungen</a></li>
+          <li><a class="hover:text-white" href="ueber-mich.html">Über mich</a></li>
+          <li><a class="hover:text-white" href="kontakt.html">Kontakt</a></li>
+        </ul>
+      </div>
     </div>
+    <p class="mx-auto mt-10 max-w-6xl px-5 text-sm text-violett-100/60 md:px-8">© <span id="jahr">2026</span> Brigitta Brunner, Unterkulm</p>
   </footer>
 
   <script>
@@ -294,9 +196,6 @@
       menu.classList.toggle('flex', offen);
       knopf.setAttribute('aria-expanded', offen);
     });
-    menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
-      if (window.innerWidth < 768) { menu.classList.add('hidden'); menu.classList.remove('flex'); knopf.setAttribute('aria-expanded', false); }
-    }));
     document.getElementById('jahr').textContent = new Date().getFullYear();
   </script>
 </body>

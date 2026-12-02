@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="de-CH">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{titel}}</title>
+  <meta name="description" content="{{beschreibung}}">
+  <meta name="theme-color" content="#1c1640">
+  <meta property="og:title" content="{{titel}}">
+  <meta property="og:description" content="{{beschreibung}}">
+  <meta property="og:image" content="assets/img/praxis-aussen.jpg">
+  <link rel="icon" href="assets/img/icon.jpg">
+  <link rel="preload" href="assets/fonts/cormorant-garamond-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a href="#inhalt" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-full focus:bg-white focus:px-5 focus:py-3">Zum Inhalt springen</a>
+
+  <header id="kopf" class="fixed inset-x-0 top-0 z-40 transition-colors duration-300">
+    <nav class="mx-auto flex max-w-6xl items-center justify-between px-5 py-4 md:px-8" aria-label="Hauptnavigation">
+      <a href="index.html" class="font-serif text-2xl font-semibold text-white">Himmelsfunke</a>
+      <button id="menu-knopf" class="rounded-full p-2 text-white md:hidden" aria-expanded="false" aria-controls="menu" aria-label="Menü öffnen">
+        <svg class="h-7 w-7" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <ul id="menu" class="absolute inset-x-4 top-full hidden flex-col gap-1 rounded-2xl bg-nacht/95 p-4 text-lg text-white shadow-xl backdrop-blur md:static md:flex md:flex-row md:items-center md:gap-8 md:bg-transparent md:p-0 md:text-base md:shadow-none md:backdrop-blur-0">
+{{navigation}}
+      </ul>
+    </nav>
+  </header>
+
+  <main id="inhalt">
+{{inhalt}}
+  </main>
+
+  <footer class="bg-nacht-900 py-14 text-base text-violett-100/80">
+    <div class="mx-auto grid max-w-6xl gap-10 px-5 md:grid-cols-3 md:px-8">
+      <div>
+        <p class="font-serif text-2xl text-white">Himmelsfunke</p>
+        <p class="mt-2">Heilpraxis für Körper, Geist und Seele, für Mensch und Tier.</p>
+      </div>
+      <div>
+        <p class="text-sm uppercase tracking-widest text-violett-300">Kontakt</p>
+        <p class="mt-2">Brigitta Brunner<br>Mittelstrasse 7, 5726 Unterkulm<br>
+          <a class="hover:text-white" href="tel:+41627760887">062 776 08 87</a> (17 bis 19 Uhr)<br>
+          <a class="hover:text-white" href="mailto:brigitta.brunner@himmelsfunke.ch">brigitta.brunner@himmelsfunke.ch</a></p>
+      </div>
+      <div>
+        <p class="text-sm uppercase tracking-widest text-violett-300">Seiten</p>
+        <ul class="mt-2 space-y-1">
+{{fussnavigation}}
+        </ul>
+      </div>
+    </div>
+    <p class="mx-auto mt-10 max-w-6xl px-5 text-sm text-violett-100/60 md:px-8">© <span id="jahr">2026</span> Brigitta Brunner, Unterkulm</p>
+  </footer>
+
+  <script>
+    const kopf = document.getElementById('kopf');
+    const knopf = document.getElementById('menu-knopf');
+    const menu = document.getElementById('menu');
+    const scrollen = () => kopf.classList.toggle('bg-nacht/90', window.scrollY > 40);
+    window.addEventListener('scroll', scrollen, { passive: true });
+    scrollen();
+    knopf.addEventListener('click', () => {
+      const offen = menu.classList.toggle('hidden') === false;
+      menu.classList.toggle('flex', offen);
+      knopf.setAttribute('aria-expanded', offen);
+    });
+    document.getElementById('jahr').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

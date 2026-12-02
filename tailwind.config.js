@@ -1,6 +1,6 @@
 /** @type {import('tailwindcss').Config} */
 module.exports = {
-  content: ['./*.html'],
+  content: ['./src/**/*.html', './build.js'],
   theme: {
     extend: {
       colors: {
@@ -14,7 +14,7 @@ module.exports = {
         sans: ['"Nunito Sans"', 'system-ui', 'sans-serif'],
       },
       backgroundImage: {
-        aurora: "url('../img/aurora.jpg')",
+        aurora: "url('../img/aurora.svg')",
       },
     },
   },
