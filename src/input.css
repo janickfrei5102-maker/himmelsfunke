@@ -35,3 +35,88 @@
 }
 @keyframes schimmer { from { opacity: .4; transform: translateX(-3%); } to { opacity: 1; transform: translateX(3%); } }
 @media (prefers-reduced-motion: reduce) { .schimmer::after { animation: none; } html { scroll-behavior: auto; } }
+
+/* ---------- Therapie-Animationen ---------- */
+.buehne { position: relative; isolation: isolate; overflow: hidden; border-radius: 2rem; aspect-ratio: 1 / 1; }
+.buehne::before { content: ""; position: absolute; inset: 0; z-index: -1; background: url('../img/aurora.svg') center / cover; }
+.buehne::after { content: ""; position: absolute; inset: 0; z-index: -1; background: rgba(19,15,46,.35); }
+.buehne svg * { transform-box: fill-box; }
+.buehne svg .pendel, .buehne svg .flamme, .buehne svg .vb { transform-box: view-box; }
+
+/* Energetische Heilsitzung */
+.chakra { fill: #fff; fill-opacity: .35; animation: chakra 7s ease-in-out infinite; animation-delay: calc(var(--i) * .8s); }
+.chakra-glow { opacity: 0; animation: glow 7s ease-in-out infinite; animation-delay: calc(var(--i) * .8s); }
+@keyframes chakra { 0%,60%,100% { fill: #fff; fill-opacity: .35; } 12%,30% { fill: var(--c); fill-opacity: 1; } }
+@keyframes glow { 0%,60%,100% { opacity: 0; } 12%,30% { opacity: .9; } }
+.aura { transform-origin: center; animation: atmen 6s ease-in-out infinite; }
+.aura-2 { animation-delay: -2s; }
+@keyframes atmen { 0%,100% { transform: scale(.96); opacity: .5; } 50% { transform: scale(1.04); opacity: 1; } }
+.strahl { animation: strahl 7s ease-in-out infinite; transform-origin: center top; }
+@keyframes strahl { 0%,100% { opacity: 0; transform: translateY(-20px); } 20%,70% { opacity: .9; } 100% { transform: translateY(220px); } }
+
+/* Matrix-Rhythmus-Therapie */
+.welle-lauf { stroke-dasharray: 600; animation: lauf 2.6s linear infinite; }
+@keyframes lauf { from { stroke-dashoffset: 600; } to { stroke-dashoffset: 0; } }
+.vibrieren { animation: vibr .12s linear infinite alternate; }
+@keyframes vibr { to { transform: translateX(3px); } }
+.zelle { transform-origin: center; animation: zelle 2.6s ease-in-out infinite; animation-delay: calc(var(--c) * .22s); }
+.zelle-huelle { fill: #8e8aa3; fill-opacity: .5; stroke: #fff; stroke-opacity: .4; stroke-width: 2; animation: zellfarbe 2.6s ease-in-out infinite; animation-delay: calc(var(--c) * .22s); }
+@keyframes zelle { 0%,100% { transform: scale(.9); } 50% { transform: scale(1.12); } }
+@keyframes zellfarbe { 0%,100% { fill: #8e8aa3; } 50% { fill: #e7a6dd; fill-opacity: .8; } }
+
+/* Homöopathie */
+.pendel { transform-origin: 130px 60px; animation: pendel 3.4s ease-in-out infinite; }
+@keyframes pendel { 0%,100% { transform: rotate(-24deg); } 50% { transform: rotate(24deg); } }
+.globulus { opacity: 0; animation: fall 3.5s ease-in infinite; animation-delay: calc(var(--i) * .55s); }
+@keyframes fall { 0% { opacity: 0; transform: translate(0,0); } 10% { opacity: 1; } 85% { opacity: 1; transform: translate(var(--x),150px); } 100% { opacity: 0; transform: translate(var(--x),155px); } }
+
+/* Radionik */
+.regler { animation: regler 6s ease-in-out infinite; animation-delay: calc(var(--i) * -1.4s); }
+@keyframes regler { 0%,100% { transform: rotate(-50deg); } 50% { transform: rotate(80deg); } }
+.anzeige { animation: anzeige 4s ease-in-out infinite; }
+@keyframes anzeige { 0%,100% { transform: scaleX(.3); } 50% { transform: scaleX(2.2); } }
+.ring { transform-origin: center; opacity: 0; animation: ring 3.6s ease-out infinite; animation-delay: calc(var(--i) * .9s); }
+@keyframes ring { 0% { opacity: .9; transform: scale(.5); } 100% { opacity: 0; transform: scale(9); } }
+.foto-glanz { animation: glanz 3.6s ease-in-out infinite; }
+@keyframes glanz { 0%,100% { opacity: .1; } 50% { opacity: .5; } }
+.tag { fill: #fff; fill-opacity: .25; animation: tag 7s linear infinite; animation-delay: calc(var(--i) * 1s); }
+@keyframes tag { 0%,12% { fill: #e7a6dd; fill-opacity: 1; } 18%,100% { fill: #fff; fill-opacity: .25; } }
+
+/* Tierkommunikation */
+.herz { transform-origin: center; animation: herz 1.6s ease-in-out infinite; }
+@keyframes herz { 0%,100% { transform: scale(1); } 30% { transform: scale(1.25); } 60% { transform: scale(1); } }
+.auge { transform-origin: center; animation: blinzeln 5s infinite; }
+@keyframes blinzeln { 0%,92%,100% { transform: scaleY(1); } 96% { transform: scaleY(.1); } }
+
+/* Mediale Botschaften */
+.funkeln { animation: funkeln 3s ease-in-out infinite; animation-delay: calc(var(--i) * .4s); }
+@keyframes funkeln { 0%,100% { opacity: .2; } 50% { opacity: 1; } }
+.portal { animation: atmen 6s ease-in-out infinite; transform-origin: center; }
+.kronenring { transform-origin: center; animation: kronenring 3.6s ease-in-out infinite; }
+@keyframes kronenring { 0%,100% { opacity: .3; transform: scale(.9); } 50% { opacity: 1; transform: scale(1.15); } }
+
+/* Trauerbegleitung */
+.flamme { transform-origin: 200px 194px; animation: flamme 2.4s ease-in-out infinite alternate; }
+@keyframes flamme { 0% { transform: scale(1) rotate(-2deg); } 50% { transform: scale(1.05,1.1) rotate(1.5deg); } 100% { transform: scale(.97,1.04) rotate(-1deg); } }
+.glut { animation: atmen 4s ease-in-out infinite; transform-origin: center; }
+.licht-steigt { opacity: 0; animation: steigt 7s ease-out infinite; animation-delay: calc(var(--i) * 1.1s); }
+@keyframes steigt { 0% { opacity: 0; transform: translate(0,0); } 15% { opacity: 1; } 100% { opacity: 0; transform: translate(var(--x),-120px); } }
+
+/* Haus- und Geschäftsreinigung */
+.schatten { animation: schatten 9s ease-in-out infinite; animation-delay: calc(var(--i) * .5s); }
+@keyframes schatten { 0%,35% { opacity: .9; } 60%,92% { opacity: 0; } 100% { opacity: .9; } }
+.haus-hell { animation: hell 9s ease-in-out infinite; }
+@keyframes hell { 0%,35% { opacity: 0; } 65%,92% { opacity: 1; } 100% { opacity: 0; } }
+.fluss { opacity: 0; animation: fluss 9s linear infinite; }
+@keyframes fluss { 0%,50% { opacity: 0; stroke-dashoffset: 0; } 65%,92% { opacity: 1; } 100% { opacity: 0; stroke-dashoffset: -260; } }
+.rauch { animation: rauch 1.8s ease-out infinite; animation-delay: calc(var(--i) * .6s); }
+@keyframes rauch { 0% { opacity: .6; transform: translate(0,0) scale(.6); } 100% { opacity: 0; transform: translate(6px,-30px) scale(2); } }
+
+/* Eintritts-Animation der Abschnitte */
+.js .erscheint { opacity: 0; transform: translateY(28px); transition: opacity .8s ease, transform .8s ease; }
+.js .erscheint.sichtbar { opacity: 1; transform: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  .buehne svg *, .buehne svg { animation: none !important; }
+  .js .erscheint { opacity: 1; transform: none; transition: none; }
+}
