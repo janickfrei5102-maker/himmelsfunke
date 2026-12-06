@@ -209,7 +209,7 @@ ${schritte}
           <h2 class="text-4xl md:text-5xl">Rufen Sie mich an</h2>
           <p class="mt-3 max-w-xl text-lg text-violett-50/90">Sie erreichen mich von 9 bis 18 Uhr. Im Gespräch finden wir gemeinsam einen Termin. Falls das Telefon gerade nicht bedient ist, rufe ich Sie zurück.</p>
         </div>
-        <a href="${telefon}" class="btn-hell">062 776 08 87</a>
+        <a href="${telefon}" data-anruf class="btn-hell">062 776 08 87</a>
       </div>
     </section>`;
 }

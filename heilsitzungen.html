@@ -57,7 +57,7 @@
         <h1 class="max-w-3xl text-5xl leading-[1.05] text-white md:text-6xl">Heilsitzungen für Mensch und Tier</h1>
         <p class="mt-6 max-w-2xl text-xl text-violett-50/90">Viele Behandlungen sind als Fernbehandlung möglich. Nur für die Schmerztherapie ist ein Besuch in meiner Heilpraxis nötig.</p>
         <p class="mt-4 max-w-2xl text-xl text-violett-50/90">Rufen Sie mich gerne an, damit wir gemeinsam das Passende für Sie finden.</p>
-        <a href="tel:+41627760887" class="btn-hell mt-8">062 776 08 87</a>
+        <a href="tel:+41627760887" data-anruf class="btn-hell mt-8">062 776 08 87</a>
       </div>
     </section>
 
@@ -379,7 +379,7 @@
           <h2 class="text-4xl md:text-5xl">Nicht sicher, was passt?</h2>
           <p class="mt-3 max-w-xl text-lg text-violett-50/90">Erzählen Sie mir am Telefon, was Sie bewegt. Sie erreichen mich von 9 bis 18 Uhr. Falls das Telefon gerade nicht bedient ist, rufe ich Sie zurück.</p>
         </div>
-        <a href="tel:+41627760887" class="btn-hell">062 776 08 87</a>
+        <a href="tel:+41627760887" data-anruf class="btn-hell">062 776 08 87</a>
       </div>
     </section>
   </main>
@@ -440,6 +440,28 @@
     document.querySelectorAll('.erscheint').forEach(el => io ? io.observe(el) : el.classList.add('sichtbar'));
     const nachholen = () => document.querySelectorAll('.erscheint:not(.sichtbar)').forEach(el => { if (el.getBoundingClientRect().top < window.innerHeight) el.classList.add('sichtbar'); });
     window.addEventListener('scroll', nachholen, { passive: true });
+    // Telefonzeiten: ausserhalb wird der Anrufknopf zum Hinweis, ab wann man anrufen kann.
+    const telefonzeit = { von: 9, bis: 18 };
+    const anrufKnoepfe = [...document.querySelectorAll('[data-anruf]')].map(el => ({ el, href: el.getAttribute('href'), html: el.innerHTML }));
+    const uhr = '<svg class="h-5 w-5 shrink-0" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path stroke-linecap="round" d="M12 7v5l3 2"/></svg>';
+    const telefonStatus = () => {
+      const teile = new Intl.DateTimeFormat('de-CH', { timeZone: 'Europe/Zurich', hour: 'numeric', minute: 'numeric', hourCycle: 'h23' }).formatToParts(new Date());
+      const stunde = +teile.find(t => t.type === 'hour').value + teile.find(t => t.type === 'minute').value / 60;
+      const offen = stunde >= telefonzeit.von && stunde < telefonzeit.bis;
+      const wann = stunde < telefonzeit.von ? 'Heute ab ' + telefonzeit.von + ' Uhr' : 'Morgen ab ' + telefonzeit.von + ' Uhr';
+      anrufKnoepfe.forEach(({ el, href, html }) => {
+        if (offen) { el.setAttribute('href', href); el.innerHTML = html; el.removeAttribute('data-zu'); }
+        else { el.removeAttribute('href'); el.innerHTML = uhr + '<span>' + wann + ': 062&nbsp;776&nbsp;08&nbsp;87</span>'; el.setAttribute('data-zu', ''); }
+      });
+      document.querySelectorAll('[data-anruf-status]').forEach(el => {
+        el.classList.replace('hidden', 'flex');
+        el.innerHTML = offen
+          ? '<span class="h-2.5 w-2.5 rounded-full bg-emerald-400"></span>Jetzt erreichbar'
+          : '<span class="h-2.5 w-2.5 rounded-full bg-amber-300"></span>Zurzeit nicht erreichbar. ' + wann + ' wieder.';
+      });
+    };
+    telefonStatus();
+    setInterval(telefonStatus, 60000);
     document.getElementById('jahr').textContent = new Date().getFullYear();
   </script>
 </body>
