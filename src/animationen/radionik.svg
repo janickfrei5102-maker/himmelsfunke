@@ -1,0 +1,25 @@
+<svg viewBox="0 0 400 400" class="relative h-full w-full" role="img" aria-label="Ein Radionikgerät sendet über die Antenne Wellen zu einem Foto, Tag für Tag">
+<circle class="ring" style="--i:0" cx="160" cy="112" r="16" fill="none" stroke="#e7a6dd" stroke-width="2"/>
+<circle class="ring" style="--i:1" cx="160" cy="112" r="16" fill="none" stroke="#e7a6dd" stroke-width="2"/>
+<circle class="ring" style="--i:2" cx="160" cy="112" r="16" fill="none" stroke="#e7a6dd" stroke-width="2"/>
+<circle class="ring" style="--i:3" cx="160" cy="112" r="16" fill="none" stroke="#e7a6dd" stroke-width="2"/>
+<rect x="40" y="215" width="150" height="105" rx="14" fill="#fff" fill-opacity=".08" stroke="#fff" stroke-opacity=".55" stroke-width="2"/>
+<circle cx="78" cy="252" r="14" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="2"/><line class="regler" style="--i:0" x1="78" y1="240" x2="78" y2="264" stroke="#e7a6dd" stroke-width="3" stroke-linecap="round"/>
+<circle cx="115" cy="252" r="14" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="2"/><line class="regler" style="--i:1" x1="115" y1="240" x2="115" y2="264" stroke="#e7a6dd" stroke-width="3" stroke-linecap="round"/>
+<circle cx="152" cy="252" r="14" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="2"/><line class="regler" style="--i:2" x1="152" y1="240" x2="152" y2="264" stroke="#e7a6dd" stroke-width="3" stroke-linecap="round"/>
+<rect x="60" y="282" width="110" height="20" rx="5" fill="#e7a6dd" fill-opacity=".25"/><rect class="anzeige" x="64" y="287" width="40" height="10" rx="3" fill="#e7a6dd"/>
+<line x1="160" y1="215" x2="160" y2="120" stroke="#fff" stroke-opacity=".7" stroke-width="2.5"/><circle cx="160" cy="112" r="7" fill="#e7a6dd"/>
+<rect class="foto-glanz" x="257" y="112" width="111" height="136" rx="14" fill="#e7a6dd" filter="url(#r-blur)"/>
+<rect x="265" y="120" width="95" height="120" rx="8" fill="#fff" fill-opacity=".08" stroke="#fff" stroke-opacity=".55" stroke-width="2"/>
+<circle cx="312" cy="160" r="15" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="2"/>
+<path d="M285 225 C285 200 297 190 312 190 C327 190 339 200 339 225" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="2"/>
+<defs><filter id="r-blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="8"/></filter></defs>
+<circle class="tag" style="--i:0" cx="80" cy="362" r="9"/>
+<circle class="tag" style="--i:1" cx="120" cy="362" r="9"/>
+<circle class="tag" style="--i:2" cx="160" cy="362" r="9"/>
+<circle class="tag" style="--i:3" cx="200" cy="362" r="9"/>
+<circle class="tag" style="--i:4" cx="240" cy="362" r="9"/>
+<circle class="tag" style="--i:5" cx="280" cy="362" r="9"/>
+<circle class="tag" style="--i:6" cx="320" cy="362" r="9"/>
+
+</svg>

@@ -1,0 +1,19 @@
+<svg viewBox="0 0 400 400" class="relative h-full w-full" role="img" aria-label="Eine Katze und ein Mensch, zwischen ihnen fliessen Lichtfunken hin und her, darüber ein pulsierendes Herz">
+<path d="M138 185 C170 100 250 100 278 160" fill="none" stroke="#fff" stroke-opacity=".25" stroke-width="2" stroke-dasharray="4 8"/>
+<path class="herz" d="M208 84 C208 84 186 70 186 57 C186 49 193 44 199 44 C203 44 206 46 208 49 C210 46 213 44 217 44 C223 44 230 49 230 57 C230 70 208 84 208 84 Z" fill="#c24fb6"/>
+<ellipse cx="105" cy="285" rx="46" ry="55" fill="#fff" fill-opacity=".08" stroke="#fff" stroke-opacity=".55" stroke-width="2"/>
+<path d="M147 320 C195 325 195 262 168 252" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="2.5" stroke-linecap="round"/>
+<polygon points="80,180 84,146 102,170" fill="#fff" fill-opacity=".08" stroke="#fff" stroke-opacity=".55" stroke-width="2"/><polygon points="108,170 126,146 130,180" fill="#fff" fill-opacity=".08" stroke="#fff" stroke-opacity=".55" stroke-width="2"/>
+<circle cx="105" cy="198" r="32" fill="#fff" fill-opacity=".08" stroke="#fff" stroke-opacity=".55" stroke-width="2"/>
+<ellipse class="auge" cx="94" cy="195" rx="4" ry="6" fill="#facc15"/><ellipse class="auge" cx="116" cy="195" rx="4" ry="6" fill="#facc15"/>
+<path d="M101 208 L105 212 L109 208" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="1.5"/>
+<circle cx="300" cy="175" r="32" fill="#fff" fill-opacity=".08" stroke="#fff" stroke-opacity=".55" stroke-width="2"/>
+<path d="M245 335 C245 250 270 212 300 212 C330 212 355 250 355 335 Z" fill="#fff" fill-opacity=".08" stroke="#fff" stroke-opacity=".55" stroke-width="2"/>
+<circle r="5" fill="#e7a6dd"><animateMotion dur="3s" begin="0s" repeatCount="indefinite" path="M138 185 C170 100 250 100 278 160"/><animate attributeName="opacity" values="0;1;1;0" dur="3s" begin="0s" repeatCount="indefinite"/></circle>
+<circle r="5" fill="#e7a6dd"><animateMotion dur="3s" begin="1s" repeatCount="indefinite" path="M138 185 C170 100 250 100 278 160"/><animate attributeName="opacity" values="0;1;1;0" dur="3s" begin="1s" repeatCount="indefinite"/></circle>
+<circle r="5" fill="#e7a6dd"><animateMotion dur="3s" begin="2s" repeatCount="indefinite" path="M138 185 C170 100 250 100 278 160"/><animate attributeName="opacity" values="0;1;1;0" dur="3s" begin="2s" repeatCount="indefinite"/></circle>
+<circle r="4" fill="#fff"><animateMotion dur="3s" begin="0.5s" repeatCount="indefinite" path="M138 185 C170 100 250 100 278 160" keyPoints="1;0" keyTimes="0;1" calcMode="linear"/><animate attributeName="opacity" values="0;1;1;0" dur="3s" begin="0.5s" repeatCount="indefinite"/></circle>
+<circle r="4" fill="#fff"><animateMotion dur="3s" begin="1.5s" repeatCount="indefinite" path="M138 185 C170 100 250 100 278 160" keyPoints="1;0" keyTimes="0;1" calcMode="linear"/><animate attributeName="opacity" values="0;1;1;0" dur="3s" begin="1.5s" repeatCount="indefinite"/></circle>
+<circle r="4" fill="#fff"><animateMotion dur="3s" begin="2.5s" repeatCount="indefinite" path="M138 185 C170 100 250 100 278 160" keyPoints="1;0" keyTimes="0;1" calcMode="linear"/><animate attributeName="opacity" values="0;1;1;0" dur="3s" begin="2.5s" repeatCount="indefinite"/></circle>
+
+</svg>

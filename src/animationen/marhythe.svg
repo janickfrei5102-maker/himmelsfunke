@@ -1,0 +1,38 @@
+<svg viewBox="0 0 400 400" class="relative h-full w-full" role="img" aria-label="Ein Resonator sendet eine Welle, verkrampfte graue Zellen beginnen farbig im Takt zu schwingen">
+<defs><clipPath id="m-clip"><rect x="84" y="0" width="316" height="400"/></clipPath></defs>
+<g clip-path="url(#m-clip)"><path class="welle-lauf" d="M80 200 q10 -20 20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0" fill="none" stroke="#e7a6dd" stroke-width="3" stroke-opacity=".75"/></g>
+<rect x="24" y="162" width="46" height="76" rx="16" fill="#fff" fill-opacity=".08" stroke="#fff" stroke-opacity=".55" stroke-width="2"/>
+<rect class="vibrieren" x="60" y="184" width="26" height="32" rx="9" fill="#e7a6dd"/>
+<text x="47" y="268" text-anchor="middle" fill="#fff" fill-opacity=".85" font-size="15" font-family="Nunito Sans, sans-serif">8 bis 12 Hz</text>
+<g class="zelle" style="--c:0"><circle class="zelle-huelle" cx="130" cy="110" r="16"/><circle cx="130" cy="110" r="5" fill="#fff" fill-opacity=".55"/></g>
+<g class="zelle" style="--c:1"><circle class="zelle-huelle" cx="175" cy="110" r="16"/><circle cx="175" cy="110" r="5" fill="#fff" fill-opacity=".55"/></g>
+<g class="zelle" style="--c:2"><circle class="zelle-huelle" cx="220" cy="110" r="16"/><circle cx="220" cy="110" r="5" fill="#fff" fill-opacity=".55"/></g>
+<g class="zelle" style="--c:3"><circle class="zelle-huelle" cx="265" cy="110" r="16"/><circle cx="265" cy="110" r="5" fill="#fff" fill-opacity=".55"/></g>
+<g class="zelle" style="--c:4"><circle class="zelle-huelle" cx="310" cy="110" r="16"/><circle cx="310" cy="110" r="5" fill="#fff" fill-opacity=".55"/></g>
+<g class="zelle" style="--c:5"><circle class="zelle-huelle" cx="355" cy="110" r="16"/><circle cx="355" cy="110" r="5" fill="#fff" fill-opacity=".55"/></g>
+<g class="zelle" style="--c:0"><circle class="zelle-huelle" cx="130" cy="155" r="16"/><circle cx="130" cy="155" r="5" fill="#fff" fill-opacity=".55"/></g>
+<g class="zelle" style="--c:1"><circle class="zelle-huelle" cx="175" cy="155" r="16"/><circle cx="175" cy="155" r="5" fill="#fff" fill-opacity=".55"/></g>
+<g class="zelle" style="--c:2"><circle class="zelle-huelle" cx="220" cy="155" r="16"/><circle cx="220" cy="155" r="5" fill="#fff" fill-opacity=".55"/></g>
+<g class="zelle" style="--c:3"><circle class="zelle-huelle" cx="265" cy="155" r="16"/><circle cx="265" cy="155" r="5" fill="#fff" fill-opacity=".55"/></g>
+<g class="zelle" style="--c:4"><circle class="zelle-huelle" cx="310" cy="155" r="16"/><circle cx="310" cy="155" r="5" fill="#fff" fill-opacity=".55"/></g>
+<g class="zelle" style="--c:5"><circle class="zelle-huelle" cx="355" cy="155" r="16"/><circle cx="355" cy="155" r="5" fill="#fff" fill-opacity=".55"/></g>
+<g class="zelle" style="--c:0"><circle class="zelle-huelle" cx="130" cy="200" r="16"/><circle cx="130" cy="200" r="5" fill="#fff" fill-opacity=".55"/></g>
+<g class="zelle" style="--c:1"><circle class="zelle-huelle" cx="175" cy="200" r="16"/><circle cx="175" cy="200" r="5" fill="#fff" fill-opacity=".55"/></g>
+<g class="zelle" style="--c:2"><circle class="zelle-huelle" cx="220" cy="200" r="16"/><circle cx="220" cy="200" r="5" fill="#fff" fill-opacity=".55"/></g>
+<g class="zelle" style="--c:3"><circle class="zelle-huelle" cx="265" cy="200" r="16"/><circle cx="265" cy="200" r="5" fill="#fff" fill-opacity=".55"/></g>
+<g class="zelle" style="--c:4"><circle class="zelle-huelle" cx="310" cy="200" r="16"/><circle cx="310" cy="200" r="5" fill="#fff" fill-opacity=".55"/></g>
+<g class="zelle" style="--c:5"><circle class="zelle-huelle" cx="355" cy="200" r="16"/><circle cx="355" cy="200" r="5" fill="#fff" fill-opacity=".55"/></g>
+<g class="zelle" style="--c:0"><circle class="zelle-huelle" cx="130" cy="245" r="16"/><circle cx="130" cy="245" r="5" fill="#fff" fill-opacity=".55"/></g>
+<g class="zelle" style="--c:1"><circle class="zelle-huelle" cx="175" cy="245" r="16"/><circle cx="175" cy="245" r="5" fill="#fff" fill-opacity=".55"/></g>
+<g class="zelle" style="--c:2"><circle class="zelle-huelle" cx="220" cy="245" r="16"/><circle cx="220" cy="245" r="5" fill="#fff" fill-opacity=".55"/></g>
+<g class="zelle" style="--c:3"><circle class="zelle-huelle" cx="265" cy="245" r="16"/><circle cx="265" cy="245" r="5" fill="#fff" fill-opacity=".55"/></g>
+<g class="zelle" style="--c:4"><circle class="zelle-huelle" cx="310" cy="245" r="16"/><circle cx="310" cy="245" r="5" fill="#fff" fill-opacity=".55"/></g>
+<g class="zelle" style="--c:5"><circle class="zelle-huelle" cx="355" cy="245" r="16"/><circle cx="355" cy="245" r="5" fill="#fff" fill-opacity=".55"/></g>
+<g class="zelle" style="--c:0"><circle class="zelle-huelle" cx="130" cy="290" r="16"/><circle cx="130" cy="290" r="5" fill="#fff" fill-opacity=".55"/></g>
+<g class="zelle" style="--c:1"><circle class="zelle-huelle" cx="175" cy="290" r="16"/><circle cx="175" cy="290" r="5" fill="#fff" fill-opacity=".55"/></g>
+<g class="zelle" style="--c:2"><circle class="zelle-huelle" cx="220" cy="290" r="16"/><circle cx="220" cy="290" r="5" fill="#fff" fill-opacity=".55"/></g>
+<g class="zelle" style="--c:3"><circle class="zelle-huelle" cx="265" cy="290" r="16"/><circle cx="265" cy="290" r="5" fill="#fff" fill-opacity=".55"/></g>
+<g class="zelle" style="--c:4"><circle class="zelle-huelle" cx="310" cy="290" r="16"/><circle cx="310" cy="290" r="5" fill="#fff" fill-opacity=".55"/></g>
+<g class="zelle" style="--c:5"><circle class="zelle-huelle" cx="355" cy="290" r="16"/><circle cx="355" cy="290" r="5" fill="#fff" fill-opacity=".55"/></g>
+
+</svg>

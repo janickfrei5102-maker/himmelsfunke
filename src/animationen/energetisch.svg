@@ -1,0 +1,19 @@
+<svg viewBox="0 0 400 400" class="relative h-full w-full" role="img" aria-label="Sitzende Figur, deren sieben Chakren nacheinander farbig aufleuchten">
+<defs>
+<linearGradient id="e-strahl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".6"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<filter id="e-blur" x="-150%" y="-150%" width="400%" height="400%"><feGaussianBlur stdDeviation="7"/></filter>
+</defs>
+<ellipse class="aura" cx="200" cy="205" rx="150" ry="175" fill="none" stroke="#e7a6dd" stroke-width="2"/>
+<ellipse class="aura aura-2" cx="200" cy="205" rx="122" ry="145" fill="none" stroke="#c3a6e0" stroke-width="1.5"/>
+<circle cx="200" cy="110" r="26" fill="#fff" fill-opacity=".08" stroke="#fff" stroke-opacity=".55" stroke-width="2"/>
+<path d="M200 142 C160 142 142 162 137 200 L130 250 C112 262 82 275 77 300 C77 318 112 322 200 322 C288 322 323 318 323 300 C318 275 288 262 270 250 L263 200 C258 162 240 142 200 142 Z" fill="#fff" fill-opacity=".08" stroke="#fff" stroke-opacity=".55" stroke-width="2"/>
+<rect class="strahl" x="186" y="0" width="28" height="120" fill="url(#e-strahl)"/>
+<circle class="chakra-glow" style="--i:0" cx="200" cy="72" r="17" fill="#c084fc" filter="url(#e-blur)"/><circle class="chakra" style="--i:0;--c:#c084fc" cx="200" cy="72" r="8"/>
+<circle class="chakra-glow" style="--i:1" cx="200" cy="108" r="17" fill="#818cf8" filter="url(#e-blur)"/><circle class="chakra" style="--i:1;--c:#818cf8" cx="200" cy="108" r="8"/>
+<circle class="chakra-glow" style="--i:2" cx="200" cy="142" r="17" fill="#38bdf8" filter="url(#e-blur)"/><circle class="chakra" style="--i:2;--c:#38bdf8" cx="200" cy="142" r="8"/>
+<circle class="chakra-glow" style="--i:3" cx="200" cy="190" r="17" fill="#4ade80" filter="url(#e-blur)"/><circle class="chakra" style="--i:3;--c:#4ade80" cx="200" cy="190" r="8"/>
+<circle class="chakra-glow" style="--i:4" cx="200" cy="228" r="17" fill="#facc15" filter="url(#e-blur)"/><circle class="chakra" style="--i:4;--c:#facc15" cx="200" cy="228" r="8"/>
+<circle class="chakra-glow" style="--i:5" cx="200" cy="262" r="17" fill="#fb923c" filter="url(#e-blur)"/><circle class="chakra" style="--i:5;--c:#fb923c" cx="200" cy="262" r="8"/>
+<circle class="chakra-glow" style="--i:6" cx="200" cy="295" r="17" fill="#f87171" filter="url(#e-blur)"/><circle class="chakra" style="--i:6;--c:#f87171" cx="200" cy="295" r="8"/>
+
+</svg>

@@ -1,0 +1,15 @@
+<svg viewBox="0 0 400 400" class="relative h-full w-full" role="img" aria-label="Aus einem leuchtenden Himmel sinken Lichtkugeln zu einem Menschen">
+<defs>
+<radialGradient id="m6-portal"><stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset=".4" stop-color="#e7a6dd" stop-opacity=".5"/><stop offset="1" stop-color="#e7a6dd" stop-opacity="0"/></radialGradient>
+<filter id="m6-blur" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="5"/></filter>
+</defs>
+<circle class="funkeln" style="--i:0" cx="60" cy="40" r="2" fill="#fff"/><circle class="funkeln" style="--i:1" cx="110" cy="120" r="2" fill="#fff"/><circle class="funkeln" style="--i:2" cx="340" cy="50" r="2" fill="#fff"/><circle class="funkeln" style="--i:3" cx="300" cy="140" r="2" fill="#fff"/><circle class="funkeln" style="--i:4" cx="40" cy="170" r="2" fill="#fff"/><circle class="funkeln" style="--i:5" cx="365" cy="200" r="2" fill="#fff"/><circle class="funkeln" style="--i:6" cx="150" cy="30" r="2" fill="#fff"/><circle class="funkeln" style="--i:7" cx="250" cy="25" r="2" fill="#fff"/>
+<ellipse class="portal" cx="200" cy="72" rx="150" ry="60" fill="url(#m6-portal)"/>
+<ellipse class="kronenring" cx="200" cy="250" rx="30" ry="8" fill="none" stroke="#e7a6dd" stroke-width="2.5"/>
+<circle cx="200" cy="288" r="30" fill="#fff" fill-opacity=".08" stroke="#fff" stroke-opacity=".55" stroke-width="2"/>
+<path d="M135 400 C135 345 162 322 200 322 C238 322 265 345 265 400" fill="#fff" fill-opacity=".08" stroke="#fff" stroke-opacity=".55" stroke-width="2"/>
+<g><circle r="11" fill="#e7a6dd" filter="url(#m6-blur)"/><circle r="5" fill="#fff"/><animateMotion dur="3.6s" begin="0s" repeatCount="indefinite" path="M130 90 C118 165 190 190 200 248"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.15;.8;1" dur="3.6s" begin="0s" repeatCount="indefinite"/></g>
+<g><circle r="11" fill="#e7a6dd" filter="url(#m6-blur)"/><circle r="5" fill="#fff"/><animateMotion dur="3.6s" begin="1.2s" repeatCount="indefinite" path="M200 100 L200 248"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.15;.8;1" dur="3.6s" begin="1.2s" repeatCount="indefinite"/></g>
+<g><circle r="11" fill="#e7a6dd" filter="url(#m6-blur)"/><circle r="5" fill="#fff"/><animateMotion dur="3.6s" begin="2.4s" repeatCount="indefinite" path="M272 92 C285 168 210 190 200 248"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.15;.8;1" dur="3.6s" begin="2.4s" repeatCount="indefinite"/></g>
+
+</svg>

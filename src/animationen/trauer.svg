@@ -1,0 +1,13 @@
+<svg viewBox="0 0 400 400" class="relative h-full w-full" role="img" aria-label="Eine brennende Kerze, aus der Flamme steigen kleine Lichter auf">
+<defs>
+<radialGradient id="t-glut"><stop offset="0" stop-color="#ffd89a" stop-opacity=".65"/><stop offset="1" stop-color="#ffd89a" stop-opacity="0"/></radialGradient>
+<linearGradient id="t-flamme" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#ff9d4d"/><stop offset=".6" stop-color="#ffd27a"/><stop offset="1" stop-color="#fff6d6"/></linearGradient>
+</defs>
+<circle class="glut" cx="200" cy="170" r="140" fill="url(#t-glut)"/>
+<circle class="licht-steigt" style="--i:0;--x:-30px" cx="200" cy="128" r="3" fill="#ffe9b8"/><circle class="licht-steigt" style="--i:1;--x:22px" cx="200" cy="128" r="3" fill="#ffe9b8"/><circle class="licht-steigt" style="--i:2;--x:-12px" cx="200" cy="128" r="3" fill="#ffe9b8"/><circle class="licht-steigt" style="--i:3;--x:36px" cx="200" cy="128" r="3" fill="#ffe9b8"/><circle class="licht-steigt" style="--i:4;--x:-40px" cx="200" cy="128" r="3" fill="#ffe9b8"/><circle class="licht-steigt" style="--i:5;--x:10px" cx="200" cy="128" r="3" fill="#ffe9b8"/>
+<ellipse cx="200" cy="342" rx="78" ry="13" fill="#fff" fill-opacity=".15"/>
+<rect x="168" y="200" width="64" height="142" rx="8" fill="#f6ecff" fill-opacity=".92"/>
+<path d="M168 214 C176 214 178 232 184 232 C190 232 190 212 198 212" fill="none" stroke="#e6d6f5" stroke-width="5" stroke-linecap="round"/>
+<line x1="200" y1="200" x2="200" y2="186" stroke="#3b2a4a" stroke-width="3" stroke-linecap="round"/>
+<g class="flamme"><path d="M200 112 C215 140 224 156 224 170 C224 185 213 194 200 194 C187 194 176 185 176 170 C176 156 185 140 200 112 Z" fill="url(#t-flamme)"/><path d="M200 150 C207 163 211 170 211 177 C211 184 206 189 200 189 C194 189 189 184 189 177 C189 170 193 163 200 150 Z" fill="#fff" fill-opacity=".85"/></g>
+</svg>
