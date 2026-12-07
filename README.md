@@ -48,4 +48,4 @@ Ablauf der ersten Inbetriebnahme:
 4. Nochmals von Hand starten, mit ausgeschaltetem Testlauf.
 5. Variable `DEPLOY_AKTIV` auf `true` setzen.
 
-Der Workflow merkt sich auf dem Server, was er hochgeladen hat, und löscht nur Dateien, die er selbst früher hochgeladen hat.
+Der Workflow lädt per lftp nur hoch und überschreibt geänderte Dateien. Auf dem Server löscht er nie etwas.
