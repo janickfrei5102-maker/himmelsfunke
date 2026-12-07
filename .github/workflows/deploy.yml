@@ -54,10 +54,14 @@ jobs:
         run: |
           OPT=""; [ "$TESTLAUF" = "true" ] && OPT="--dry-run"
           # Lädt nur hoch und überschreibt, löscht auf dem Server nie etwas.
-          lftp -u "$FTP_USERNAME,$FTP_PASSWORD" -e "
-            set ftp:ssl-force true; set ftp:ssl-protect-data true; set net:max-retries 3;
-            echo '--- Kontoverzeichnis ---'; cls -la /;
-            echo '--- Zielordner vorher ---'; cls -la $ZIEL;
-            mirror --reverse --verbose --parallel=2 $OPT ./_site/ $ZIEL;
-            echo '--- Zielordner nachher ---'; cls -la $ZIEL;
-            bye" "$FTP_SERVER"
+          cat > befehle.lftp <<EOF
+          echo "--- Kontoverzeichnis ---"
+          cls -la /
+          echo "--- Zielordner vorher ---"
+          cls -la $ZIEL
+          mirror --reverse --verbose --parallel=2 $OPT ./_site/ $ZIEL
+          echo "--- Zielordner nachher ---"
+          cls -la $ZIEL
+          bye
+          EOF
+          lftp -u "$FTP_USERNAME,$FTP_PASSWORD" -e "set ftp:ssl-force true; set ftp:ssl-protect-data true; set net:max-retries 3; source befehle.lftp" "$FTP_SERVER"
