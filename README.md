@@ -7,14 +7,19 @@ Statische Website der Heilpraxis Himmelsfunke (Brigitta Brunner, Unterkulm), geb
 | Datei | Inhalt |
 |---|---|
 | `index.html` | Home |
-| `heilsitzungen.html` | Alle Heilsitzungen mit Preisen |
+| `heilsitzungen.html` | Übersicht aller Heilsitzungen |
 | `ueber-mich.html` | Werdegang und Ausbildungen |
-| `kontakt.html` | Kontaktdaten und Praxisräume |
+| `kontakt.html` | Kontaktdaten |
+| acht weitere `*.html` | je eine Seite pro Heilsitzung, erzeugt aus `src/heilsitzungen.js` |
 
 ## Bearbeiten
 
-Die HTML-Dateien im Hauptverzeichnis werden erzeugt. Inhalte werden in `src/seiten/` bearbeitet,
-Kopf, Navigation und Fusszeile in `src/layout.html`.
+Die HTML-Dateien im Hauptverzeichnis werden erzeugt und nicht von Hand bearbeitet.
+
+- `src/heilsitzungen.js`: Texte, Preise und Fotos der acht Heilsitzungen. Daraus entstehen Einzelseiten, Übersicht, Kacheln, Menü und Fusszeile.
+- `src/seiten/`: die vier Hauptseiten. Die erste Zeile enthält Titel und Beschreibung.
+- `src/layout.html`: Kopf, Menü, Fusszeile, Skripte. Hier stehen auch die Telefonzeiten (`telefonzeit`), nach denen sich die Anrufknöpfe richten.
+- `src/animationen/`: die animierten SVG-Grafiken der Heilsitzungen.
 
 ```bash
 npm install
@@ -26,26 +31,22 @@ Schriften liegen lokal in `assets/fonts/` (keine Verbindung zu Google).
 
 ## Veröffentlichen
 
-Die Seite wird bei jedem Push auf `main` automatisch per FTPS auf das Webhosting (Plesk) hochgeladen
-(`.github/workflows/deploy.yml`). Hochgeladen werden die vier HTML-Dateien, `favicon.ico`, `.htaccess` und `assets/`.
+Der Workflow `.github/workflows/deploy.yml` baut die Seite und lädt sie per FTPS (lftp) in den Ordner `/httpdocs/`
+des Webhostings (Plesk bei Metanet). Hochgeladen werden alle HTML-Dateien, `favicon.ico`, `.htaccess` und `assets/`.
+Der Workflow lädt nur hoch und überschreibt geänderte Dateien. Auf dem Server löscht er nie etwas.
 
 Einrichtung in GitHub unter Settings, Secrets and variables, Actions:
 
 | Typ | Name | Inhalt |
 |---|---|---|
-| Secret | `FTP_SERVER` | FTP-Servername laut Plesk, z. B. `ftp.example.ch` |
+| Secret | `FTP_SERVER` | Servername, auf den das FTP-Zertifikat lautet (der Plesk-Server, nicht die Domain) |
 | Secret | `FTP_USERNAME` | FTP-Benutzer |
 | Secret | `FTP_PASSWORD` | FTP-Passwort |
-| Variable (optional) | `FTP_DIR` | Zielordner, Standard `/httpdocs/`. Bei einem FTP-Konto, das nur auf `httpdocs` zeigt: `/` |
-| Variable (optional) | `FTP_PROTOCOL` | `ftps` (Standard), `ftp` oder `ftps-legacy` |
-| Variable | `DEPLOY_AKTIV` | `true` schaltet den Upload bei jedem Push ein |
+| Variable (optional) | `FTP_DIR` | Zielordner, Standard `/httpdocs/` |
+| Variable | `DEPLOY_AKTIV` | `true` lädt bei jedem Push auf `main` automatisch hoch, sonst nur von Hand |
 
-Ablauf der ersten Inbetriebnahme:
+Von Hand starten: Actions, „Auf Webhosting hochladen (FTPS)“, „Run workflow“. Mit aktivem Testlauf zeigt das
+Protokoll nur, was hochgeladen würde.
 
-1. WordPress in Plesk über das WordPress Toolkit entfernen (nach einem Backup).
-2. Secrets anlegen.
-3. Unter Actions den Workflow "Auf Webhosting hochladen" von Hand starten, mit aktivem Testlauf. Das Protokoll zeigt, was hochgeladen würde.
-4. Nochmals von Hand starten, mit ausgeschaltetem Testlauf.
-5. Variable `DEPLOY_AKTIV` auf `true` setzen.
-
-Der Workflow lädt per lftp nur hoch und überschreibt geänderte Dateien. Auf dem Server löscht er nie etwas.
+Ohne GitHub: `npm run build` ausführen und die oben genannten Dateien per FTPS in `/httpdocs/` laden.
+Die Seite braucht weder Datenbank noch PHP.
