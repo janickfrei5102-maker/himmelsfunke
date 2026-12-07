@@ -9,10 +9,6 @@ on:
         description: "Testlauf: zeigt nur an, was hochgeladen würde, ohne den Server zu ändern"
         type: boolean
         default: true
-      aufraeumen:
-        description: "Vor dem Hochladen alles im Zielordner löschen (z. B. altes WordPress), ausser .well-known"
-        type: boolean
-        default: false
 
 concurrency:
   group: deploy
@@ -46,45 +42,22 @@ jobs:
           find _site -type f | sort
 
       - name: lftp installieren
-        if: github.event_name == 'workflow_dispatch'
         run: sudo apt-get update -qq && sudo apt-get install -y -qq lftp
 
-      - name: Inhalt des Zielordners anzeigen
-        if: github.event_name == 'workflow_dispatch'
+      - name: Server anzeigen, Dateien hochladen
         env:
           FTP_SERVER: ${{ secrets.FTP_SERVER }}
           FTP_USERNAME: ${{ secrets.FTP_USERNAME }}
           FTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
           ZIEL: ${{ vars.FTP_DIR || '/httpdocs/' }}
+          TESTLAUF: ${{ github.event_name == 'workflow_dispatch' && inputs.testlauf }}
         run: |
-          lftp -u "$FTP_USERNAME,$FTP_PASSWORD" -e "set ftp:ssl-force true; set ftp:ssl-protect-data true; cd $ZIEL; cls -la; bye" "$FTP_SERVER"
-
-      - name: Zielordner leeren (altes WordPress entfernen)
-        if: github.event_name == 'workflow_dispatch' && inputs.aufraeumen && !inputs.testlauf
-        env:
-          FTP_SERVER: ${{ secrets.FTP_SERVER }}
-          FTP_USERNAME: ${{ secrets.FTP_USERNAME }}
-          FTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
-          ZIEL: ${{ vars.FTP_DIR || '/httpdocs/' }}
-        run: |
-          case "$ZIEL" in *httpdocs*) ;; *) echo "Abbruch: Zielordner $ZIEL ist nicht httpdocs"; exit 1;; esac
-          lftp -u "$FTP_USERNAME,$FTP_PASSWORD" -e "set ftp:ssl-force true; set ftp:ssl-protect-data true; cd $ZIEL; cls -1a; bye" "$FTP_SERVER" > liste.txt
-          grep -vxE '\.|\.\.|\.well-known/?' liste.txt | sed 's#/$##' > loeschen.txt || true
-          echo "Wird gelöscht:"; cat loeschen.txt
-          {
-            echo "cd $ZIEL"
-            while IFS= read -r f; do echo "rm -r -f \"$f\""; done < loeschen.txt
-            echo "cls -la; bye"
-          } > befehle.lftp
-          lftp -u "$FTP_USERNAME,$FTP_PASSWORD" -e "set ftp:ssl-force true; set ftp:ssl-protect-data true; source befehle.lftp" "$FTP_SERVER"
-
-      - name: Per FTPS hochladen
-        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
-        with:
-          server: ${{ secrets.FTP_SERVER }}
-          username: ${{ secrets.FTP_USERNAME }}
-          password: ${{ secrets.FTP_PASSWORD }}
-          protocol: ${{ vars.FTP_PROTOCOL || 'ftps' }}
-          server-dir: ${{ vars.FTP_DIR || '/httpdocs/' }}
-          local-dir: ./_site/
-          dry-run: ${{ github.event_name == 'workflow_dispatch' && inputs.testlauf }}
+          OPT=""; [ "$TESTLAUF" = "true" ] && OPT="--dry-run"
+          # Lädt nur hoch und überschreibt, löscht auf dem Server nie etwas.
+          lftp -u "$FTP_USERNAME,$FTP_PASSWORD" -e "
+            set ftp:ssl-force true; set ftp:ssl-protect-data true; set net:max-retries 3;
+            echo '--- Kontoverzeichnis ---'; cls -la /;
+            echo '--- Zielordner vorher ---'; cls -la $ZIEL;
+            mirror --reverse --verbose --parallel=2 $OPT ./_site/ $ZIEL;
+            echo '--- Zielordner nachher ---'; cls -la $ZIEL;
+            bye" "$FTP_SERVER"
